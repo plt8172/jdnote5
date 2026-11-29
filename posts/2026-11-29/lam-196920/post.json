@@ -1,0 +1,78 @@
+{
+  "id": "lam-196920",
+  "company": "Lam Research",
+  "title": "식각(Etch) 장비\n서비스 엔지니어",
+  "title_en": "Field Service Engineer (경력/Etch)",
+  "role_detail": "Field Service Engineer (경력/Etch) — 평택(Pyeongtaek), Field Service Engineering 부서",
+  "location": "평택",
+  "experience": "석사 신입 OK",
+  "english": "우대",
+  "deadline": null,
+  "tags": [
+    "석사 신입 OK",
+    "학사 경력 1년"
+  ],
+  "hook": "고객사 팹에서 식각(Etch) 장비를 설치·수리하는 직무.\n**석사 이상이면 경력 없이** 지원할 수 있어요.",
+  "duties": [
+    {
+      "text": "고객사 현장 장비 수리·정비·설치",
+      "sub": "이전 설치·시동(start-up) 포함"
+    },
+    {
+      "text": "부품 단위까지 문제 진단·조치",
+      "sub": "장비 정지 시간 최소화"
+    },
+    {
+      "text": "교육·인증으로 장비·Lam 제품 공부"
+    },
+    {
+      "text": "작업 기록·보고, 고객에게 장비 상태 공유"
+    }
+  ],
+  "duties_tip": "고객 앞에서 Lam을 대표하는 현장 엔지니어예요.",
+  "requirements": [
+    {
+      "text": "전자·공학 학사 + 경력 1년 이상"
+    },
+    {
+      "text": "또는 석사 이상 (경력 무관)"
+    },
+    {
+      "text": "전기·기계 도면·매뉴얼 해석",
+      "sub": "클린룸 근무, 잦은 출장·교대 가능"
+    }
+  ],
+  "requirements_tip": "원문에 '졸업생 지원 가능'이라고 적혀 있어요.",
+  "preferred": [
+    {
+      "text": "MS 오피스 등 기본 컴퓨터 활용"
+    },
+    {
+      "text": "반도체 장비 설치·정비·수리 경험"
+    },
+    {
+      "text": "영어 말하기·쓰기"
+    },
+    {
+      "text": "기초 분석·문제 해결 능력"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Lam Research 채용 사이트 접속",
+      "sub": "careers.lamresearch.com"
+    },
+    {
+      "text": "\"Field Service Engineer (경력/Etch)\" 검색",
+      "sub": "평택(Pyeongtaek) 공고"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Lam Research 채용 사이트",
+  "short": "Lam Research · Etch FSE",
+  "link": "https://careers.lamresearch.com/careers/job/1099552517311",
+  "caption": "Lam Research 식각(Etch) 장비 서비스 엔지니어(Field Service Engineer) · 평택\n\n고객사 팹 현장에서 Lam의 식각(Etch) 장비를 설치·이전·수리·정비하는 필드 서비스 엔지니어 직무예요. 장비 문제를 부품 단위까지 진단해 조치하고, 교육·인증을 받으며 장비를 배워요. 작업 기록을 남기고 고객에게 장비 상태를 공유해요.\n\n✔ 전자·공학 계열 학사 + 경력 1년 이상\n✔ 또는 석사 이상 학위 (경력 무관)\n✔ 전기·기계 도면·매뉴얼 해석\n✔ 클린룸 근무, 잦은 국내외 출장·교대·대기 근무 가능\n✔ 우대: 반도체 장비 정비 경험, 영어 소통, MS 오피스\n\n원문에 마감일은 나와 있지 않아요. 채용되면 닫힐 수 있으니 일찍 지원하세요.\n원문: Lam Research 채용 사이트 (careers.lamresearch.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #LamResearch #램리서치 #장비엔지니어 #필드서비스엔지니어 #식각 #석사신입 #평택",
+  "slides": 5
+}
