@@ -185,9 +185,6 @@
 "https://www.asml.com/en/careers/find-your-job/computer-science--software-engineering-internship-productivity-reporting-automation-j00356532": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/computer-systems-storage-software-engineer-j00355917": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/continuous-improvement-lean-expert-j00354443": {
 "kr": false
 },
@@ -287,6 +284,9 @@
 "https://www.asml.com/en/careers/find-your-job/cs-duv-senior-upgrade-install-and-relocation-engineer-hsinchu-j00344128": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/cs-duv-tw-regional-central-technical-support-engineer--metrology-j00359485": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/cs-duv-upgrade-install-and-relocation-engineer--kaohsiung-j00350661": {
 "kr": false
 },
@@ -369,9 +369,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-metrology-and-ilp-competency-taichung-j00358906": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-metrology-and-ilp-competency-tainan-j00350354": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-power-performance-taichung-j00351348": {
@@ -490,6 +487,9 @@
 },
 "https://www.asml.com/en/careers/find-your-job/cs-upgrade-install-and-relocation-uir-associate-engineer-kaohsiung-j00334838": {
 "kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/cscm-cm-skh-infab-planner-j00358316": {
+"kr": true
 },
 "https://www.asml.com/en/careers/find-your-job/cscm-customer-site-lead-j00351927": {
 "kr": true
@@ -711,6 +711,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/electron-optics-designer-j00354868": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/electronics-design-engineer-j00351919": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/embedded-software-engineer-j00352651": {
@@ -1028,9 +1031,6 @@
 "https://www.asml.com/en/careers/find-your-job/internship--droplet-generation-research-j00357536": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/internship--euv-cscm-uir-j00355836": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/internship--euv-optical-metrology-engineer-j00358146": {
 "kr": false
 },
@@ -1044,9 +1044,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship--mechatronicsengineer-j00356543": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/internship-ai-research-and-development-j00357860": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-chandler-cs-duv--euv-j00357416": {
@@ -1136,22 +1133,13 @@
 "https://www.asml.com/en/careers/find-your-job/internship-fse-j00358433": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/internship-generative-ai-developer-j00355346": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/internship-global-mobility-team-intern-hsinchu-j00354807": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/internship-hbo-euv-sustaining-j00357476": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-hr-people-services-asia-1-year-contract-hsinchu-j00353643": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-industrialmechanical-engineer-co-op-j00359203": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/internship-integrate-gui-and-llm-j00357014": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-it-intern-one-year-contract-hsinchu-j00349395": {
@@ -1245,9 +1233,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-platform-software-engineer-in-test-j00354558": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/internship-product-engineer-computational-model-j00355245": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-software-engineer-j00357859": {
@@ -1344,6 +1329,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/manufacturing--production-engineer-mechatronics--linkou-j00347063": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/manufacturing--production-engineer-team-lead-mechatronics-mechanical-linkou-j00340448": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/manufacturing--production-engineer-team-lead-optics--linkou-ntf-j00358749": {
@@ -1619,6 +1607,9 @@
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-team-lead-quality-control--compressed-work-week-cww-back-end-days-6am-6pm-every-thursday-friday-saturday-every-other-wed-j00356183": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/optical-fabrication-tech-cww-front-end-days-j00359055": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-600-pm--600-am-sunday-monday-tuesday-and-every-other-saturday-j00357833": {
 "kr": false
 },
@@ -1641,9 +1632,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-cww-front-end-nights-600-pm--600-am-sunday-monday-tuesday-and-every-other-saturday-j00352604": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-cww-front-end-nights-600-pm--600-am-sunday-monday-tuesday-and-every-other-saturday-j00358332": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-j00355959": {
@@ -1683,6 +1671,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/pd-material-planning-team-lead-linkou-j00356496": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/pd-supply-chain-analyst-linkou-j00357608": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/pd-supply-chain-operational-planner-field-service-hub-2nd-line-linkou-j00351428": {
@@ -1883,6 +1874,12 @@
 "https://www.asml.com/en/careers/find-your-job/science-communication--writing-internship-technology-storytelling-j00353997": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/scm-specialist-j00359279": {
+"kr": true
+},
+"https://www.asml.com/en/careers/find-your-job/scm-specialist-j00359322": {
+"kr": true
+},
 "https://www.asml.com/en/careers/find-your-job/security-and-risk-project-change-manager-j00342680": {
 "kr": false
 },
@@ -1950,9 +1947,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-electron-optics-engineer-j00355835": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/senior-electronics-design-engineer-j00351919": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-electrostatics-high-voltage-specialist-j00348816": {
@@ -2106,9 +2100,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-supply-chain-planner-based-in-gujarat-india-j00353742": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/senior-technician-j00356097": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/seniorprincipal-devsecops-engineer-j00353912": {
@@ -2376,12 +2367,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/technical-trainer-euvduv-j00357544": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/technician-j00356659": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/technician-j00356661": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/test-measurement-engineer-j00351753": {
