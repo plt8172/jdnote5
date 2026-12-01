@@ -1,0 +1,74 @@
+{
+  "id": "lam-197438",
+  "company": "Lam Research",
+  "title": "장비 소프트웨어\n개발 엔지니어",
+  "title_en": "Software Engineer Sys 2",
+  "role_detail": "Software Engineer Sys 2 · Global Products Group 소프트웨어팀 — 용인(Yongin)",
+  "location": "용인",
+  "experience": "석사 신입 OK",
+  "english": "미기재",
+  "deadline": null,
+  "tags": [
+    "신입 지원 가능",
+    "SW 개발"
+  ],
+  "hook": "식각·증착 장비에 들어가는 소프트웨어를 만드는 개발 직무.\n**석사는 경력 없이도** 지원할 수 있어요.",
+  "duties": [
+    {
+      "text": "장비 SW 설계·개발·디버깅",
+      "sub": "기능 개선과 신제품용"
+    },
+    {
+      "text": "고객 요구사항·새 기능을 기존 앱에 구현"
+    },
+    {
+      "text": "기존 코드 유지보수·문제 해결"
+    },
+    {
+      "text": "문서·흐름도·깔끔한 코드로 결과 정리"
+    }
+  ],
+  "duties_tip": "고객사 방문 출장은 10% 미만이에요.",
+  "requirements": [
+    {
+      "text": "학사+경력 2년 또는 석사 이상",
+      "sub": "컴퓨터·전자·기계공학"
+    },
+    {
+      "text": "객체지향(OOP)·디자인 패턴·상태 머신"
+    },
+    {
+      "text": "멀티스레딩·통신(TCP/IP·CAN·UART)"
+    }
+  ],
+  "requirements_tip": "원문에 '졸업생 지원 가능'이라고 적혀 있어요.",
+  "preferred": [
+    {
+      "text": "반도체 장비 경험"
+    },
+    {
+      "text": "분산 제어 시스템 경험"
+    },
+    {
+      "text": "C++ 또는 C# 개발 능력"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Lam Research 채용 사이트 접속",
+      "sub": "careers.lamresearch.com"
+    },
+    {
+      "text": "\"Software Engineer Sys 2\" 검색",
+      "sub": "용인(Yongin) 공고"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Lam Research 채용 사이트",
+  "short": "Lam Research · 장비 SW 개발",
+  "link": "https://careers.lamresearch.com/careers/job/1099552803381",
+  "caption": "Lam Research 장비 소프트웨어 개발 엔지니어(Software Engineer Sys 2) · 용인\n\nLam의 식각(Etch)·증착(Deposition) 장비 전체에 쓰이는 소프트웨어를 중앙 SW팀에서 설계·개발·디버깅하는 직무예요. 고객 요구사항과 새 기능을 기존 애플리케이션에 구현하고, 기존 코드를 유지보수하며 문서·흐름도로 결과를 정리해요.\n\n✔ 컴퓨터·전자·기계공학 학사 + 경력 2년 이상, 또는 석사 이상(경력 무관)\n✔ 객체지향(OOP) 설계·디자인 패턴·유한 상태 머신\n✔ 멀티스레딩(선점형 스레드 스케줄링)\n✔ 통신 프로토콜: Ethernet(TCP/IP), CAN, UART\n➕ 반도체 장비·분산 제어 시스템 경험, C++·C# 우대\n✔ 원문에 '졸업생 지원 가능(graduate eligible)' 명시\n✔ 고객사 출장 10% 미만\n\n원문에 마감일은 나와 있지 않아요. 채용되면 닫힐 수 있으니 일찍 지원하세요.\n원문: Lam Research 채용 사이트 (careers.lamresearch.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #LamResearch #램리서치 #소프트웨어엔지니어 #신입채용 #용인",
+  "slides": 5
+}
