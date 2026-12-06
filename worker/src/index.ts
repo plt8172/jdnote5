@@ -10,6 +10,7 @@
 
 import { InstagramClient, InstagramError, isRateLimit } from "./instagram";
 import { Block, cardBlocks, reviewActions, updateMessage, verifySlackSignature, withStatus } from "./slack";
+import { handleSp98Action, SP98_PREFIX } from "./shitposts98";
 
 export interface Env {
   SLACK_SIGNING_SECRET: string;
@@ -19,6 +20,8 @@ export interface Env {
   IG_API_VERSION: string;
   POSTS_BASE_URL: string;
   STATE: KVNamespace;
+  /** shitposts98 승인 버튼용 (src/shitposts98.ts). */
+  SP98_GITHUB_TOKEN?: string;
 }
 
 // 버튼 value: "<날짜>/<카드 id>". 경로 조작을 막기 위해 형식을 엄격히 제한한다.
@@ -96,6 +99,11 @@ export default {
     if (!raw) return new Response("", { status: 200 });
     const payload = JSON.parse(raw) as SlackAction;
     const action = payload.actions?.[0];
+    // shitposts98 밈 승인 버튼도 같은 Slack 앱으로 들어온다.
+    if (payload.type === "block_actions" && action?.action_id.startsWith(SP98_PREFIX)) {
+      ctx.waitUntil(handleSp98Action(env, action.action_id, action.value, payload));
+      return new Response("", { status: 200 });
+    }
     if (payload.type !== "block_actions" || !action || !KEY_PATTERN.test(action.value)) {
       return new Response("", { status: 200 });
     }

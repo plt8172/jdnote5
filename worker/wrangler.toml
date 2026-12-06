@@ -1,5 +1,7 @@
 # JD노트 승인·게시 Worker (Semifeed Worker와 별개로 배포한다)
 # 배포 절차는 worker/README.md 참고. 시크릿은 이 파일이 아니라 `wrangler secret put`으로 등록한다.
+# shitposts98 밈 승인 버튼(action_id sp98_*)도 같은 Slack 앱으로 받아 shitposts98 review.yml을 실행한다(src/shitposts98.ts).
+# 시크릿 SP98_GITHUB_TOKEN: plt8172/shitposts98 전용 fine-grained PAT (Actions: Read and write).
 name = "jdnote"
 main = "src/index.ts"
 compatibility_date = "2026-10-01"
