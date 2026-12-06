@@ -443,6 +443,8 @@ describe("startNextAuto", () => {
     expect(last.ts).toBe("1760000000.000100");
     expect(last.text).toContain("게시 완료");
     expect(last.text).toContain("자동 게시");
+    // 게시가 끝나면 [지금 게시][반려] 버튼은 사라진다.
+    expect(slackUpdates(calls).every((u: { blocks: { block_id?: string }[] }) => !u.blocks.some((b) => b.block_id === "jdnote_review"))).toBe(true);
     expect(last.blocks.filter((b: { type: string }) => b.type === "image")).toHaveLength(3);
 
     const next = withQueue(items);
