@@ -70,6 +70,24 @@ class SlackTest(unittest.TestCase):
         self.assertEqual(len(images), 3)
         self.assertEqual(message["blocks"][-1]["elements"][0]["value"], "2026-11-04/sample-fse")
 
+    def test_auto_message_and_queue(self):
+        post = json.loads((self.post_dir / "post.json").read_text(encoding="utf-8"))
+        message = slack_post.build_message("C1", post, "2026-11-04/sample-fse", ["u1", "u2"], auto_delay=10)
+        self.assertEqual(message["blocks"][-2]["block_id"], "jdnote_status")
+        self.assertEqual(message["blocks"][-1]["elements"][0]["text"]["text"], "지금 게시")
+        manual = slack_post.build_message("C1", post, "2026-11-04/sample-fse", ["u1", "u2"])
+        self.assertEqual(manual["blocks"][-1]["elements"][0]["text"]["text"], "승인")
+
+        from datetime import datetime, timezone
+        queue = self.tmp / "autopost.json"
+        now = datetime(2026, 12, 7, tzinfo=timezone.utc)
+        old = {"key": "2026-11-01/old", "channel": "C1", "ts": "1.1", "queued_at": "2026-11-01T00:00:00Z"}
+        queue.write_text(json.dumps({"items": [old]}), encoding="utf-8")
+        entry = {"key": "2026-12-07/a", "channel": "C1", "ts": "1.2", "queued_at": "2026-12-07T00:00:00Z"}
+        slack_post.enqueue(queue, [entry], now)
+        slack_post.enqueue(queue, [entry], now)
+        self.assertEqual(json.loads(queue.read_text(encoding="utf-8"))["items"], [entry])
+
     def test_gap_in_slides_is_rejected(self):
         for i in (1, 3):
             (self.post_dir / f"{i}.jpg").write_bytes(b"x")

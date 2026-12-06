@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""공고마다 Slack 메시지 하나를 보낸다: 슬라이드 이미지 + 캡션 미리보기 + [승인][반려] 버튼.
+"""공고마다 Slack 메시지 하나를 보낸다: 슬라이드 이미지 + 캡션 미리보기 + 버튼.
+
+자동 게시(`config/jdnote.json`의 `auto_publish: true`, 기본):
+    메시지에 "잠시 뒤 자동 게시" 안내와 [지금 게시][반려] 버튼을 달고, 보낸 메시지를
+    state/autopost.json(자동 게시 대기열)에 적는다. 이 파일을 main에 푸시하면 Worker Cron이
+    대기열을 읽어 `auto_publish_delay_minutes`가 지난 공고부터 하나씩 게시한다.
+    그 전에 [반려]를 누르면 게시하지 않는다.
+수동 승인(`auto_publish: false` 또는 --manual): 예전처럼 [승인][반려]만 달고 대기열에 적지 않는다.
 
     JDNOTE_SLACK_BOT_TOKEN=xoxb-... python3 scripts/slack_post.py posts/2026-11-04/<id>/post.json [...]
     python3 scripts/slack_post.py --dry-run posts/...post.json   # 보낼 내용만 출력
@@ -17,6 +24,7 @@ raw URL의 post.json(캡션·슬라이드 수)과 1.jpg… 를 찾는다.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import os
 import sys
@@ -32,6 +40,9 @@ CAPTION_LIMIT = 2200  # Instagram 캡션 최대 길이
 HASHTAG_LIMIT = 30
 PREVIEW_LIMIT = 2800  # Slack section 텍스트 최대 3000자
 MAX_SLIDES = 10  # Instagram 캐러셀 최대 장수
+QUEUE_PATH = ROOT / "state" / "autopost.json"
+QUEUE_KEEP_DAYS = 3  # Worker는 하루 지난 항목을 게시하지 않는다. 기록용으로 조금 더 남긴다.
+STATUS_BLOCK_ID = "jdnote_status"  # Worker가 상태 줄을 바꿔 끼울 때 찾는 id
 
 
 def post_key(post_path: Path) -> str:
@@ -79,7 +90,8 @@ def wait_until_public(url: str, attempts: int = 6, delay: float = 5.0) -> bool:
     return False
 
 
-def build_message(channel: str, post: dict, key: str, image_urls: list[str]) -> dict:
+def build_message(channel: str, post: dict, key: str, image_urls: list[str], auto_delay: int | None = None) -> dict:
+    """auto_delay가 있으면 자동 게시 안내와 [지금 게시][반려], 없으면 [승인][반려]."""
     caption = post["caption"]
     if len(caption) > PREVIEW_LIMIT:
         caption = caption[: PREVIEW_LIMIT - 1] + "…"
@@ -88,27 +100,46 @@ def build_message(channel: str, post: dict, key: str, image_urls: list[str]) -> 
         {"type": "image", "block_id": f"slide_{i}", "image_url": url, "alt_text": f"{title} {i}/{len(image_urls)}"}
         for i, url in enumerate(image_urls, start=1)
     ]
+    blocks = [
+        *images,
+        {"type": "section", "block_id": "caption", "text": {"type": "mrkdwn", "text": f"*캡션 미리보기*\n{caption}"}},
+        {"type": "context", "block_id": "source", "elements": [{"type": "mrkdwn", "text": f"원문: <{post['link']}|{post.get('company') or '공고 링크'}> · 공고 `{key}` · {len(image_urls)}장"}]},
+    ]
+    if auto_delay is not None:
+        status = f"🤖 {auto_delay}분쯤 뒤부터 자동으로 게시됩니다 (여러 건이면 5분 간격). 올리지 않으려면 [반려]를 누르세요."
+        blocks.append({"type": "context", "block_id": STATUS_BLOCK_ID, "elements": [{"type": "mrkdwn", "text": status}]})
+    blocks.append({
+        "type": "actions",
+        "block_id": "jdnote_review",
+        "elements": [
+            {"type": "button", "action_id": "approve", "style": "primary", "value": key,
+             "text": {"type": "plain_text", "text": "지금 게시" if auto_delay is not None else "승인"}},
+            {"type": "button", "action_id": "reject", "style": "danger", "value": key,
+             "text": {"type": "plain_text", "text": "반려"}},
+        ],
+    })
+    prefix = "자동 게시 예정" if auto_delay is not None else "게시 승인 요청"
     return {
         "channel": channel,
-        "text": f"게시 승인 요청: {post.get('company', '')} {title}",
+        "text": f"{prefix}: {post.get('company', '')} {title}",
         "unfurl_links": False,
         "unfurl_media": False,
-        "blocks": [
-            *images,
-            {"type": "section", "block_id": "caption", "text": {"type": "mrkdwn", "text": f"*캡션 미리보기*\n{caption}"}},
-            {"type": "context", "block_id": "source", "elements": [{"type": "mrkdwn", "text": f"원문: <{post['link']}|{post.get('company') or '공고 링크'}> · 공고 `{key}` · {len(image_urls)}장"}]},
-            {
-                "type": "actions",
-                "block_id": "jdnote_review",
-                "elements": [
-                    {"type": "button", "action_id": "approve", "style": "primary", "value": key,
-                     "text": {"type": "plain_text", "text": "승인"}},
-                    {"type": "button", "action_id": "reject", "style": "danger", "value": key,
-                     "text": {"type": "plain_text", "text": "반려"}},
-                ],
-            },
-        ],
+        "blocks": blocks,
     }
+
+
+def enqueue(queue_path: Path, entries: list[dict], now: dt.datetime) -> None:
+    """자동 게시 대기열에 추가한다. 같은 공고는 한 번만 두고, 오래된 항목은 지운다."""
+    queue = json.loads(queue_path.read_text(encoding="utf-8")) if queue_path.exists() else {"items": []}
+    cutoff = now - dt.timedelta(days=QUEUE_KEEP_DAYS)
+    new_keys = {e["key"] for e in entries}
+    items = [
+        item for item in queue.get("items", [])
+        if item.get("key") not in new_keys and dt.datetime.fromisoformat(item["queued_at"].replace("Z", "+00:00")) >= cutoff
+    ]
+    queue["items"] = items + entries
+    queue_path.parent.mkdir(parents=True, exist_ok=True)
+    queue_path.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def post_message(token: str, message: dict) -> dict:
@@ -127,9 +158,13 @@ def main() -> int:
     parser.add_argument("--config", type=Path, default=CONFIG_PATH)
     parser.add_argument("--dry-run", action="store_true", help="보내지 않고 메시지 JSON만 출력")
     parser.add_argument("--skip-url-check", action="store_true", help="raw URL 공개 여부 확인 생략 (테스트용)")
+    parser.add_argument("--manual", action="store_true", help="자동 게시 설정과 무관하게 [승인][반려]로 보낸다")
+    parser.add_argument("--queue", type=Path, default=QUEUE_PATH, help="자동 게시 대기열 파일")
     args = parser.parse_args()
 
     config = json.loads(args.config.read_text(encoding="utf-8")) if args.config.exists() else {}
+    auto_delay = None if args.manual or not config.get("auto_publish") else int(config.get("auto_publish_delay_minutes", 10))
+    queued: list[dict] = []
     # 클라우드 환경의 SLACK_BOT_TOKEN·SLACK_CHANNEL_ID는 Semifeed 봇 것이라 읽지 않는다.
     # JD노트 카드가 Semifeed 봇으로 가면 버튼이 Semifeed Worker로 가서 게시되지 않는다.
     channel = os.environ.get("JDNOTE_SLACK_CHANNEL_ID") or config.get("slack_channel_id")
@@ -154,7 +189,7 @@ def main() -> int:
             print(f"[FAIL] {post_path}: " + "; ".join(errors), file=sys.stderr)
             continue
 
-        message = build_message(channel or "", post, key, urls)
+        message = build_message(channel or "", post, key, urls, auto_delay)
         if args.dry_run:
             print(json.dumps(message, ensure_ascii=False, indent=2))
             continue
@@ -164,9 +199,16 @@ def main() -> int:
             result = {"ok": False, "error": str(error)}
         if result.get("ok"):
             print(f"[ok  ] {post_path} -> ts {result.get('ts')}", file=sys.stderr)
+            if auto_delay is not None:
+                now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+                queued.append({"key": key, "channel": result.get("channel") or channel, "ts": result.get("ts"),
+                               "queued_at": now.isoformat().replace("+00:00", "Z")})
         else:
             failed += 1
             print(f"[FAIL] {post_path}: slack error {result.get('error')}", file=sys.stderr)
+    if queued:
+        enqueue(args.queue, queued, dt.datetime.now(dt.timezone.utc))
+        print(f"[auto] {len(queued)}건 자동 게시 대기열에 추가: {args.queue} (main에 푸시해야 게시됩니다)", file=sys.stderr)
     return 1 if failed else 0
 
 
