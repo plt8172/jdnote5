@@ -19,4 +19,9 @@ Claude는 공고 선별과 한국어 풀이만 맡고, 나머지는 스크립트
 6. 기록: `python3 scripts/mark_seen.py posts/<날짜>/<id>/post.json`
 7. 커밋·푸시: `posts/`, `state/` 를 main에 푸시한다 (raw URL이 공개돼야 다음 단계가 된다).
 8. Slack: `python3 scripts/slack_post.py posts/<날짜>/<id>/post.json` (JDNOTE_SLACK_BOT_TOKEN 필요. Semifeed용 SLACK_BOT_TOKEN은 쓰지 않는다)
-9. 승인되면 Worker가 캐러셀로 게시한다. 이 작업은 여기서 끝난다.
+   - 자동 게시(`config/jdnote.json`의 `auto_publish: true`)이면 메시지는 "잠시 뒤 자동 게시" 안내와 [지금 게시][반려]로 가고,
+     보낸 공고가 `state/autopost.json`(자동 게시 대기열)에 적힌다.
+9. 대기열 푸시: `git add state/autopost.json && git commit -m "autopost: <날짜>" && git push origin main`.
+   거절되면 `git pull --rebase origin main` 후 한 번 더. 그래도 실패하면 보고한다 (Slack의 [지금 게시]로 올릴 수 있다).
+10. Worker가 5분마다 대기열을 읽어, 들어간 지 10분(`auto_publish_delay_minutes`)이 지난 공고를 하나씩 캐러셀로 게시하고
+    Slack 메시지에 결과를 적는다. 이 작업은 Instagram API를 직접 부르지 않고 Slack 버튼도 누르지 않는다. 여기서 끝난다.

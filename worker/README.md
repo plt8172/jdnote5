@@ -2,6 +2,14 @@
 
 Semifeed Worker와 같은 코드 구조이고, 게시만 캐러셀로 바뀌었다. 계정·KV·Slack 앱을 Semifeed와 공유하지 않는다.
 
+## 자동 게시 (2026-12부터 기본)
+
+- 예약 작업이 `slack_post.py`로 "🤖 10분쯤 뒤 자동 게시" 메시지([지금 게시][반려])를 보내고 `state/autopost.json`에 적어 푸시한다.
+- Cron이 5분마다(분이 5의 배수) 진행 중인 게시가 없으면 대기열에서 10분 지난 공고 하나를 시작한다.
+  KV `post:<key>`가 있으면(게시·반려·실패·진행 중) 건너뛰고, 24시간 넘은 항목은 무시한다. 같은 캡션이 이미 Instagram에 있으면 발행하지 않는다.
+- 올리기 싫으면 10분 안에 [반려]. 실패하면 `failed`로 남겨 자동으로 다시 시도하지 않고, 버튼을 되살린다.
+- 끄기: `wrangler.toml`의 `AUTO_PUBLISH = "false"`, `config/jdnote.json`의 `auto_publish: false`.
+
 ## 배포 (Cloudflare 대시보드에서 관리)
 
 Worker는 Cloudflare Workers Builds로 이 저장소에 연결돼 있어서 `main`에 푸시하면 자동으로 배포된다. 클론이나 CLI는 필요 없다.

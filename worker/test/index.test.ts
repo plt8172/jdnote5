@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import worker, { Env, handleAction, processPending } from "../src/index";
+import worker, { Env, handleAction, processPending, startNextAuto } from "../src/index";
 import { cardBlocks, verifySlackSignature } from "../src/slack";
 
 const SECRET = "test-signing-secret";
@@ -29,6 +29,9 @@ function makeEnv(kv = new MemoryKV()): Env & { STATE: MemoryKV } {
     IG_USER_ID: "1784",
     IG_API_VERSION: "v26.0",
     POSTS_BASE_URL: "https://raw.example/posts",
+    AUTO_PUBLISH: "true",
+    AUTO_PUBLISH_DELAY_MIN: "10",
+    AUTOPOST_QUEUE_URL: "https://raw.example/state/autopost.json",
     STATE: kv as unknown as KVNamespace & MemoryKV,
   } as Env & { STATE: MemoryKV };
 }
@@ -256,7 +259,11 @@ describe("handleAction", () => {
     const last = slackUpdates(calls).at(-1);
     expect(last.text).toContain("게시 실패");
     expect(last.blocks.at(-1).block_id).toBe("jdnote_review");
-    expect(env.STATE.data.has(`post:${KEY}`)).toBe(false);
+    // 자동 게시가 다시 시도하지 않도록 "failed"로 남긴다. 수동 [승인]은 다시 된다.
+    expect(env.STATE.data.get(`post:${KEY}`)).toBe("failed");
+    const retry = mockFetch(["FINISHED"]);
+    await handleAction(env, "approve", KEY, payload("approve") as never, fastPoll);
+    expect(retry.some((c) => c.url.endsWith("/media_publish"))).toBe(true);
   });
 
   it("treats a publish that errors but actually went through as published (no second publish)", async () => {
@@ -396,6 +403,127 @@ describe("handleAction", () => {
     const media = calls.find((c) => c.url.endsWith("/media"))!;
     expect(media.url.startsWith("https://graph.facebook.com/")).toBe(true);
     expect(media.auth).toBe(`Bearer ${env.IG_ACCESS_TOKEN}`);
+  });
+});
+
+describe("startNextAuto", () => {
+  const NOW = Date.parse("2026-12-07T00:00:00Z");
+  const minutesAgo = (m: number) => new Date(NOW - m * 60_000).toISOString();
+  const KEY2 = "2026-11-04/asml-second";
+  const CH = "C0CEYUE1M0B";
+
+  /** mockFetch에 자동 게시 대기열 응답을 더한다. */
+  function withQueue(items: unknown[], statuses: string[] = [], recent: { id: string; caption?: string; permalink?: string }[] = []) {
+    const calls = mockFetch(statuses, [], recent);
+    const inner = globalThis.fetch;
+    vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
+      if (String(url).endsWith("/state/autopost.json")) {
+        calls.push({ url: String(url), method: "GET", body: "" });
+        return new Response(JSON.stringify({ items }), { status: 200 });
+      }
+      return inner(url, init);
+    });
+    return calls;
+  }
+  const published = (calls: Call[]) => calls.filter((c) => c.url.endsWith("/media_publish")).length;
+  const touchedInstagram = (calls: Call[]) => calls.some((c) => c.url.includes("graph.facebook.com"));
+
+  it("publishes the oldest due post, one per run, and updates its Slack message", async () => {
+    const env = makeEnv();
+    const items = [
+      { key: KEY2, channel: CH, ts: "1760000001.000200", queued_at: minutesAgo(11) },
+      { key: KEY, channel: CH, ts: "1760000000.000100", queued_at: minutesAgo(12) },
+    ];
+    const calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(calls)).toBe(1);
+    expect(env.STATE.data.get(`post:${KEY}`)).toBe("published");
+    expect(env.STATE.data.has(`post:${KEY2}`)).toBe(false);
+    const last = slackUpdates(calls).at(-1);
+    expect(last.ts).toBe("1760000000.000100");
+    expect(last.text).toContain("게시 완료");
+    expect(last.text).toContain("자동 게시");
+    expect(last.blocks.filter((b: { type: string }) => b.type === "image")).toHaveLength(3);
+
+    const next = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(next)).toBe(1);
+    const again = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(again)).toBe(0);
+  });
+
+  it("waits for the delay, skips rejected or stale posts, and does nothing when turned off", async () => {
+    const env = makeEnv();
+    env.STATE.data.set(`post:${KEY2}`, "rejected");
+    const items = [
+      { key: KEY, channel: CH, ts: "1760000000.000100", queued_at: minutesAgo(5) },
+      { key: KEY2, channel: CH, ts: "1760000001.000200", queued_at: minutesAgo(30) },
+      { key: "2026-11-03/old", channel: CH, ts: "1760000002.000300", queued_at: minutesAgo(60 * 25) },
+      { key: "../../etc", channel: CH, ts: "1760000003.000400", queued_at: minutesAgo(30) },
+    ];
+    let calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(touchedInstagram(calls)).toBe(false);
+
+    env.AUTO_PUBLISH = "false";
+    calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW + 10 * 60_000);
+    expect(calls).toHaveLength(0);
+  });
+
+  it("does not start a new post while another is pending or during a cooldown", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: CH, ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    env.STATE.data.set("pending:2026-11-03/busy", "{}");
+    let calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(touchedInstagram(calls)).toBe(false);
+
+    env.STATE.data.delete("pending:2026-11-03/busy");
+    env.STATE.data.set("ig_cooldown_until", String(Date.now() + 60_000));
+    calls = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(calls).toHaveLength(0);
+  });
+
+  it("does not publish when the same caption is already on Instagram", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: CH, ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    const calls = withQueue(items, [], [{ id: "m9", caption: "캡션 #외국계취업", permalink: "https://www.instagram.com/p/dup/" }]);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(published(calls)).toBe(0);
+    expect(calls.some((c) => /\/1784\/media$/.test(c.url))).toBe(false);
+    expect(env.STATE.data.get(`post:${KEY}`)).toBe("published");
+  });
+
+  it("marks a failed auto post so the next run does not retry it, and offers the buttons", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: CH, ts: "1760000000.000100", queued_at: minutesAgo(20) }];
+    const calls = withQueue(items, ["ERROR"]);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(env.STATE.data.get(`post:${KEY}`)).toBe("failed");
+    expect(slackUpdates(calls).at(-1).blocks.at(-1).block_id).toBe("jdnote_review");
+    const next = withQueue(items);
+    await startNextAuto(env, fastPoll, NOW);
+    expect(touchedInstagram(next)).toBe(false);
+  });
+
+  it("only starts auto posts on the 5-minute cron ticks", async () => {
+    const env = makeEnv();
+    const items = [{ key: KEY, channel: CH, ts: "1760000000.000100", queued_at: new Date(Date.now() - 20 * 60_000).toISOString() }];
+    const run = async (scheduledTime: number) => {
+      const waited: Promise<unknown>[] = [];
+      const ctx = { waitUntil: (p: Promise<unknown>) => waited.push(p) } as unknown as ExecutionContext;
+      await worker.scheduled({ scheduledTime, cron: "* * * * *" } as ScheduledController, env, ctx);
+      await Promise.all(waited);
+    };
+    let calls = withQueue(items);
+    await run(Date.parse("2026-12-07T00:03:00Z"));
+    expect(calls.some((c) => c.url.endsWith("/state/autopost.json"))).toBe(false);
+    calls = withQueue(items);
+    await run(Date.parse("2026-12-07T00:05:00Z"));
+    expect(calls.some((c) => c.url.endsWith("/state/autopost.json"))).toBe(true);
   });
 });
 

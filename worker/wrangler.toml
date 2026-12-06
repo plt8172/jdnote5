@@ -12,6 +12,11 @@ IG_USER_ID = "17841441080715865"
 IG_API_VERSION = "v26.0"
 # post.json·슬라이드를 읽을 위치. slack_post.py의 raw URL과 같아야 한다.
 POSTS_BASE_URL = "https://raw.githubusercontent.com/plt8172/jdnote5/main/posts"
+# 자동 게시: slack_post.py가 쓰는 대기열을 Cron이 5분마다 읽어, 들어간 지 AUTO_PUBLISH_DELAY_MIN분 지난 공고를
+# 한 번에 하나씩 게시한다. 그 전에 Slack에서 [반려]하면 올리지 않는다. 끄려면 "false"로 바꿔 푸시한다.
+AUTO_PUBLISH = "true"
+AUTO_PUBLISH_DELAY_MIN = "10"
+AUTOPOST_QUEUE_URL = "https://raw.githubusercontent.com/plt8172/jdnote5/main/state/autopost.json"
 
 # 처리 상태, 대기 중인 게시. `npx wrangler kv namespace create STATE`로 만든 id로 바꾼다.
 [[kv_namespaces]]
@@ -19,7 +24,7 @@ binding = "STATE"
 id = "b9bb79c30462417a941522ae3dba1bf6"
 
 [triggers]
-# 1분마다: 끝나지 않은 게시 작업(KV pending:*)을 이어서 진행
+# 1분마다: 끝나지 않은 게시 작업(KV pending:*)을 이어서 진행. 5분마다(분이 5의 배수) 자동 게시 대기열에서 하나 시작
 crons = ["* * * * *"]
 
 # Workers Logs: console.log(호출마다 남기는 x-app-usage·응답 요약)를 대시보드에 보관한다.
