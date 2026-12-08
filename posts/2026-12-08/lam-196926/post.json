@@ -1,0 +1,75 @@
+{
+  "id": "lam-196926",
+  "company": "Lam Research",
+  "title": "식각(Etch) 공정\n필드 엔지니어",
+  "title_en": "Field Process Engineer (경력/Etch)",
+  "role_detail": "Field Process Engineer (경력/Etch) — 이천(Icheon), Field Process Engineering 부서",
+  "location": "이천",
+  "experience": "석사 신입 OK",
+  "english": "소통 능력",
+  "deadline": null,
+  "tags": [
+    "석사 신입 OK",
+    "학사 경력 2년"
+  ],
+  "hook": "고객사 현장에서 식각(Etch) 장비의 공정을 맞추는 직무.\n**석사면 경력 없이** 지원할 수 있어요.",
+  "duties": [
+    {
+      "text": "고객사 장비 설치·공정 지원"
+    },
+    {
+      "text": "실험계획법(DOE)으로 공정 조건 확인",
+      "sub": "신규 설치·장비 개조 시"
+    },
+    {
+      "text": "기존 공정의 작은 변형 개발"
+    },
+    {
+      "text": "실험·데이터 분석·보고서 작성"
+    }
+  ],
+  "duties_tip": "장비가 원하는 모양대로 깎도록 공정을 맞추는 일이에요.",
+  "requirements": [
+    {
+      "text": "화학·물리·재료공학 등 석사"
+    },
+    {
+      "text": "또는 학사 + 관련 경력 2년 이상"
+    },
+    {
+      "text": "데이터 분석·문서·발표 도구 활용",
+      "sub": "클린룸 근무, 필요 시 대기(on-call)"
+    }
+  ],
+  "requirements_tip": "원문에 '졸업생 지원 가능'이라고 적혀 있어요.",
+  "preferred": [
+    {
+      "text": "통계적 공정 관리(SPC) 이해"
+    },
+    {
+      "text": "실험계획법(DOE) 이해"
+    },
+    {
+      "text": "기초 분석·문제 해결·판단 능력"
+    }
+  ],
+  "preferred_tip": "SPC·DOE는 수업·연구에서 써 봤다면 적어 두세요.",
+  "apply_steps": [
+    {
+      "text": "Lam Research 채용 사이트 접속",
+      "sub": "careers.lamresearch.com"
+    },
+    {
+      "text": "\"Field Process Engineer (경력/Etch)\" 검색",
+      "sub": "이천(Icheon) 공고"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Lam Research 채용 사이트",
+  "short": "Lam Research · Etch FPE",
+  "link": "https://careers.lamresearch.com/careers/job/1099552518593",
+  "caption": "Lam Research 식각(Etch) 공정 필드 엔지니어(Field Process Engineer) · 이천\n\n고객사 현장에서 Lam의 식각(Etch) 장비 설치와 공정을 지원하는 직무예요. 신규 설치나 장비 개조 때 실험계획법(DOE)으로 공정 조건 범위를 확인하고, 기존 공정의 작은 변형을 개발해요. 실험·데이터 분석 결과로 보고서를 쓰고 개선 방안을 제안해요.\n\n✔ 화학·물리·재료공학 등 석사 학위\n✔ 또는 학사 + 관련 경력 2년 이상\n✔ 데이터 분석·문서·발표 도구 활용, 소통 능력\n✔ 클린룸 근무, 필요 시 대기(on-call)\n✔ 우대: 통계적 공정 관리(SPC)·실험계획법(DOE) 이해\n\n원문에 '졸업생 지원 가능(graduate eligible)'이라고 적혀 있어요.\n원문에 마감일은 나와 있지 않아요. 채용되면 닫힐 수 있으니 일찍 지원하세요.\n원문: Lam Research 채용 사이트 (careers.lamresearch.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #LamResearch #램리서치 #공정엔지니어 #식각 #석사신입 #이천",
+  "slides": 5
+}
