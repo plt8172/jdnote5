@@ -113,9 +113,6 @@
 "https://www.asml.com/en/careers/find-your-job/automation-engineer-j00354540": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/business-administration--information-management-internship-project-management-support-j00357332": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/business-analyst-j00355994": {
 "kr": false
 },
@@ -126,9 +123,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/business-development-manager-j00359029": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/business-line-pmo-officer-req14828": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/chief-product-owner-integral-business-planning-j00356363": {
@@ -173,16 +167,16 @@
 "https://www.asml.com/en/careers/find-your-job/competence-manager-physical-security-j00358548": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/computer-science--artificial-intelligence-internship-change-management-j00357706": {
+"https://www.asml.com/en/careers/find-your-job/computer-systems-and-linux-engineer-j00355915": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/computer-systems-storage-software-engineer-j00355917": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/configuration-management-module-configuration-lead-j00357564": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/continuous-improvement-lean-expert-j00354443": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/continuous-polishing-technician-compressed-work-week-days-j00356098": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/coop-mechatronics-engineer-internship-j00356203": {
@@ -359,6 +353,9 @@
 "https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-source-taichung-j00358805": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-source-tainan-j00358772": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/cs-euv-technical-support-engineer-tsmc-tn-competency-scanner-tainan-j00334383": {
 "kr": false
 },
@@ -393,9 +390,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cs-hmi-application-engineer-e-beam-taichung-j00347748": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/cs-hmi-application-engineer-e-beam-taichung-j00358911": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cs-hmi-field-service-engineer-hsinchu-j00333444": {
@@ -473,9 +467,6 @@
 "https://www.asml.com/en/careers/find-your-job/cs-upgrade-install-and-relocation-associate-engineer-tainan-j00349670": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/cs-upgrade-install-and-relocation-uir-associate-engineer-j00361001": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/cs-upgrade-install-and-relocation-uir-associate-engineer-kaohsiung-j00334838": {
 "kr": false
 },
@@ -500,6 +491,9 @@
 "https://www.asml.com/en/careers/find-your-job/cscm-logistics-management-manager-hsinchu-j00360030": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/cscm-operation-administrator-1y-contract-j00358002": {
+"kr": true
+},
 "https://www.asml.com/en/careers/find-your-job/cscm-operational-planner-hsinchu-j00357309": {
 "kr": false
 },
@@ -510,9 +504,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cscm-operational-planner-tainan-j00359927": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/cscm-operational-planner-uir-tainan-j00361848": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/cscm-supply-chain-digitalization-project-lead-hsinchu-j00353429": {
@@ -572,16 +563,10 @@
 "https://www.asml.com/en/careers/find-your-job/cybersecurity-resilience-and-recovery-expert-j00350155": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/cymer-field-service-engineer-hsinchu-j00361004": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/cymerfield-service-engineer-j00314752": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/data-analyst-business-intelligence--early-career-position-j00360507": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/de-duv-gsc-asia-bottom-engineer-linkou-j00360882": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/de-duv-ibe-electrical-design-engineer-linkou-j00339803": {
@@ -674,9 +659,6 @@
 "https://www.asml.com/en/careers/find-your-job/ef-first-line-support-engineer-nxe-junior-senior-j00334028": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/ehs-manager-j00359091": {
-"kr": true
-},
 "https://www.asml.com/en/careers/find-your-job/ehs-specialist-j00354585": {
 "kr": false
 },
@@ -695,13 +677,13 @@
 "https://www.asml.com/en/careers/find-your-job/electrical-installation-manager-low-voltage-j00354076": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/electrical-integrator-duv-wafer-stage-j00355868": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/electrical-safety-engineer-j00343761": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/electron-optics-designer-j00354868": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/electrostatics-experimentalist-research-j00361310": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/embedded-software-engineer-j00352651": {
@@ -719,7 +701,16 @@
 "https://www.asml.com/en/careers/find-your-job/equipment-engineer-wet-processes-j00350084": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/euv-electrical-engineer-j00355896": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/euv-field-service-engineer-kumamoto-f23-j00343846": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/euv-msd-engineer-j00355906": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/euv-software-testintegration-automationmodel-engineer-j00355912": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/euv-uir-international-generalist-j00355650": {
@@ -789,12 +780,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/field-applications-engineer-j00357422": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/field-applications-engineer-j00360015": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/field-applications-engineer-j00360711": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/field-applications-engineer-taylor-tx-j00350254": {
@@ -914,9 +899,6 @@
 "https://www.asml.com/en/careers/find-your-job/finance--information-management-internship-process-improvement-and-ai-j00356793": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/finance-business-insight-control-for-ssp-linkou-j00354289": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/finance-finance-analyst-sales-control-hsinchu-j00356337": {
 "kr": false
 },
@@ -992,22 +974,16 @@
 "https://www.asml.com/en/careers/find-your-job/in-fab-logistics-leadilf-lead-j00353934": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/industrial-engineering--supply-chain-management-internship-intelligent-decision-support-for-reverse-supply-chain-j00356743": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/industrial-strategy-manager-j00357687": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/industrialization-engineer-sequence-upgrades-j00359005": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/innovation-management--datascience-internship-innovation-partnerships-incentives-j00354391": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/instandhalterin-produktionsanlagen-i--maintenance-technician-production-equipment-j00359168": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/integral-product-planner-ipp-j00355488": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/intern-cscm-logistics-analytics-internship-at-least-1year-contract-tainan-j00360772": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/international-euv-uir-deinstall-project-leader-j00358819": {
@@ -1091,9 +1067,6 @@
 "https://www.asml.com/en/careers/find-your-job/internship-cs-infrastructure-architecture-security-team-hsinchu-j00357779": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/internship-cs-operational-excellence-team-hsinchu-j00361849": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/internship-cs-uir-rpm-team--hsinchu-j00337144": {
 "kr": false
 },
@@ -1148,9 +1121,6 @@
 "https://www.asml.com/en/careers/find-your-job/internship-engineer-mechanicalindustrial-j00358559": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/internship-euv-end-to-end-industrialization-j00360929": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/internship-euv-software-engineer-j00359439": {
 "kr": false
 },
@@ -1166,6 +1136,9 @@
 "https://www.asml.com/en/careers/find-your-job/internship-field-service-engineer-j00357527": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/internship-finance-analyst-j00358071": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/internship-firmware-engineer-j00357390": {
 "kr": false
 },
@@ -1179,6 +1152,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-high-performance-computing-engineer-j00360732": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/internship-industrial-engineer--supply-chain-j00359463": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-industrialmechanical-engineer-co-op-j00359203": {
@@ -1239,6 +1215,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-mechanical-engineer-j00359645": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/internship-mechanical-engineer-j00360020": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/internship-mechanical-engineering-research-j00355587": {
@@ -1313,6 +1292,9 @@
 "https://www.asml.com/en/careers/find-your-job/internship-repair-reuse-database-j00358614": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/internship-sequence-engineer-j00360399": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/internship-software-engineer-j00359214": {
 "kr": false
 },
@@ -1362,12 +1344,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/lean-manufacturing-internship-building-the-central-competence-landscape-j00356738": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/learning-development-internship--asml-academy-lrc-j00356421": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/legal-legal-counsel-hsinchu-j00361864": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/lithography-system-performance-engineer-defectivity-j00358844": {
@@ -1610,22 +1586,19 @@
 "https://www.asml.com/en/careers/find-your-job/manufacturing-yieldstar-assembly-engineer-linkou-j00343704": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/material-handler-2-j00360900": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/material-handling-supervisor-j00361368": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/material-runner-ef-logistics-j00339570": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/mdu-duv-body-infra-electrical-engineer-j00355867": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/mdu-wafer-table-ib-mechatronics-engineermdu-wafer-table-ib-analyst-j00355874": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/mechanical-designer-for-sem-j00355710": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/mechanical-engineer-electrical-packaging-j00360555": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/mechanical-engineer-electrical-packaging-j00360933": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/mechanical-engineer-j00352039": {
@@ -1673,6 +1646,9 @@
 "https://www.asml.com/en/careers/find-your-job/mechatronics-engineer-j00358605": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/mechatronics-engineers-yieldstar-wafer-stage-j00355824": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/mechatronics-integration-engineer-j00355360": {
 "kr": false
 },
@@ -1683,9 +1659,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/milestone-project-lead-j00359011": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/modeling-product-engineer-j00360997": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/montagemitarbeiterin-prazisionsfertigung--assembly-operator-precision-manufacturing-j00356093": {
@@ -1709,9 +1682,6 @@
 "https://www.asml.com/en/careers/find-your-job/neurodivergent-interns-program-j00318409": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/npi-project-lead-cs-hmi-j00358725": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/nxe-production-engineering-quality-manager-j00352885": {
 "kr": false
 },
@@ -1721,9 +1691,6 @@
 "https://www.asml.com/en/careers/find-your-job/operation-ci-expert-j00338463": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/operation-manager-of-hmi-china-program-j00352434": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/operational-coordinator-fls-nxe-escalation-office-j00353337": {
 "kr": false
 },
@@ -1731,6 +1698,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/optical-coating-technician-j00359599": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/optical-design-integration-engineer-j00355909": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-cnc-technician-6am--6pm-thursday-friday-saturday-alternate-wednesdays-j00354468": {
@@ -1757,6 +1727,9 @@
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-cww-ben-wed-fri-and-every-other-saturday--bcell-j00357437": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-cww-front-end-nights-600-pm--600-am-sunday-monday-tuesday-and-every-other-saturday-j00358332": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/optical-fabrication-technician-j00357833": {
 "kr": false
 },
@@ -1778,7 +1751,7 @@
 "https://www.asml.com/en/careers/find-your-job/optics-planning-excellence-lead-j00353406": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/organizational-change-manager-j00358055": {
+"https://www.asml.com/en/careers/find-your-job/organizational-change-manager-development-engineering-j00360677": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/pcba-design-engineer-j00352044": {
@@ -1814,10 +1787,16 @@
 "https://www.asml.com/en/careers/find-your-job/physics--optics--photonics-internship-investigation-of-optical-systems-j00277833": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/physics-optical-systems-engineer-j00355913": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/plasma-and-laser-physics-engineer-j00355712": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/plasma-and-laser-physics-engineer-j00360234": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/platform-software-engineer-vcp-j00355822": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/plc-development-engineer-j00350734": {
@@ -1838,10 +1817,16 @@
 "https://www.asml.com/en/careers/find-your-job/poliererin-optische-prazisionsfertigung--optical-precision-polisher-j00355988": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/power-electronics-design-engineer-j00355862": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/preparation-specialist-in-high-tech-manufacturing--mitarbeiterin-arbeitsvorbereitung-in-der-high-tech-fertigung-j00352460": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/principal-algorithms-engineer-physics-j00354446": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/principal-engineer-mechatronics-mdu-duv-reticle-j00355891": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/principal-opto-mechanical-engineer-j00343058": {
@@ -1849,6 +1834,9 @@
 },
 "https://www.asml.com/en/careers/find-your-job/principle-software-engineer--systems-software-j00348662": {
 "kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/principle-software-engineer-j00359077": {
+"kr": true
 },
 "https://www.asml.com/en/careers/find-your-job/process-engineer--bonding-technologies--prozessingenieur-in--fugetechnologien-j00358372": {
 "kr": false
@@ -1976,10 +1964,10 @@
 "https://www.asml.com/en/careers/find-your-job/quality-supplier-manager-j00360337": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/quick-response-team-engineer-5-shift-j00347403": {
+"https://www.asml.com/en/careers/find-your-job/quality-technician-high-tech-manufacturing--technikerin-qualitatssicherung-high-tech-produktion-j00358053": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/regional-intelligence-liaison-officer-south-east-asia-sea-j00341630": {
+"https://www.asml.com/en/careers/find-your-job/quick-response-team-engineer-5-shift-j00347403": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/regional-lead-asia-accounts-receivable-cash-performance-j00354264": {
@@ -2015,6 +2003,9 @@
 "https://www.asml.com/en/careers/find-your-job/security-lead-security-incident-expert-linkou-j00358167": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/security-regional-intelligence-liaison-officer-hsinchu-j00341630": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/security-risk-incident-specialist-on-call-duty-j00359584": {
 "kr": false
 },
@@ -2025,6 +2016,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/security-senior-security-incident-analyst-linkou-j00358067": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/senior--lead-mechanical-engineer-j00355860": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-account-manager-key-us-customer-j00351109": {
@@ -2057,13 +2051,10 @@
 "https://www.asml.com/en/careers/find-your-job/senior-customer-technology-manager-j00356714": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/senior-e-beam-detector-design-engineer-j00360435": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/senior-electrical-design-engineer-j00358575": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/senior-electrical-design-engineer-j00360907": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/senior-electrical-design-engineer-pcba-j00360774": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-electrical-engineer-pcba-designer-j00351890": {
@@ -2204,6 +2195,12 @@
 "https://www.asml.com/en/careers/find-your-job/senior-media-relations-manager-j00348773": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/senior-metrology-engineer-j00355819": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/senior-on-product-performance-and-functional-engineer-optimizers-baseliner-cross-product-integrator-and-scanner-metrology-j00355806": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/senior-opc-field-applications-engineer-j00355101": {
 "kr": false
 },
@@ -2255,7 +2252,16 @@
 "https://www.asml.com/en/careers/find-your-job/senior-software-engineer-j00352948": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/senior-software-engineer-j00355870": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/senior-software-engineer-j00357985": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/senior-software-engineer-lis-alignment-j00355815": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/senior-software-engineer-scanner-metrology-optimizers-and-baseliner-j00355808": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/senior-supplier-quality-engineer-j00360429": {
@@ -2282,10 +2288,10 @@
 "https://www.asml.com/en/careers/find-your-job/service-business-development-pl-j00357467": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/service-engineer-based-in-ireland-j00361717": {
+"https://www.asml.com/en/careers/find-your-job/shift-planning-tl-j00354631": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/shift-planning-tl-j00354631": {
+"https://www.asml.com/en/careers/find-your-job/simulation-experts-j00355866": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/site-product-lead-j00356785": {
@@ -2300,6 +2306,12 @@
 "https://www.asml.com/en/careers/find-your-job/software-design-engineer-j00357114": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/software-design-engineer-leveling-j00353881": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/software-engineer-for-ecosystem-integration-j00355823": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/software-engineer-sequence-runner-j00350800": {
 "kr": false
 },
@@ -2307,12 +2319,6 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/software-quality-assurance-engineer-j00359233": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/software-quality-assurance-engineer-j00361196": {
-"kr": false
-},
-"https://www.asml.com/en/careers/find-your-job/software-quality-assurance-engineer-j00361197": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/software-testing-intern-j00340135": {
@@ -2330,6 +2336,9 @@
 "https://www.asml.com/en/careers/find-your-job/sourcing--account-lead-j00359039": {
 "kr": false
 },
+"https://www.asml.com/en/careers/find-your-job/sourcing-and-supply-chain-line-manager-j00359147": {
+"kr": false
+},
 "https://www.asml.com/en/careers/find-your-job/sourcing-lead-account-lead-j00359097": {
 "kr": false
 },
@@ -2344,6 +2353,9 @@
 },
 "https://www.asml.com/en/careers/find-your-job/sourcing-supply-chain--sourcing-account-lead-j00349086": {
 "kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/sr-customs-tax-specialist-j00359672": {
+"kr": true
 },
 "https://www.asml.com/en/careers/find-your-job/sr-ehs-specialist-j00356719": {
 "kr": false
@@ -2412,6 +2424,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/subject-matter-expert-ehs-j00354904": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/subproject-lead--high-tech-manufacturing--teilprojektleiterin-high-tech-produktion-j00359181": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/supplier-quality-engineering-group-team-lead-j00356679": {
@@ -2486,9 +2501,6 @@
 "https://www.asml.com/en/careers/find-your-job/team-lead-customer-operations-commercial-contracts-order-management-j00357028": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/team-lead-it-operations-j00910063": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/team-lead-logistics-operations-5-shift-support-j00354320": {
 "kr": false
 },
@@ -2556,6 +2568,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/test-measurement-engineer-j00351753": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/tf-lab-spc-engineer-j00357849": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/transportation-specialist-j00354573": {
@@ -2657,9 +2672,6 @@
 "https://www.asml.com/en/careers/find-your-job/upgrade-install-and-relocation-system-install-engineer-source-euv-j00353042": {
 "kr": false
 },
-"https://www.asml.com/en/careers/find-your-job/us-cscm-team-lead-j00347719": {
-"kr": false
-},
 "https://www.asml.com/en/careers/find-your-job/vacuum-system-engineer-j00349793": {
 "kr": false
 },
@@ -2676,6 +2688,9 @@
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/wave-planner-05-j00353517": {
+"kr": false
+},
+"https://www.asml.com/en/careers/find-your-job/wilton-factory-optics-fabrication-technician-j00360402": {
 "kr": false
 },
 "https://www.asml.com/en/careers/find-your-job/working-student-marketing-communications--werkstudentin-marketing-communications-no-internship-j00349896": {
