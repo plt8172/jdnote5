@@ -1,0 +1,67 @@
+{
+  "id": "asml-j-00360582",
+  "company": "ASML",
+  "title": "전산 리소그래피\n현장 응용 엔지니어",
+  "title_en": "Brion PWC FAE (Field Application Engineer)",
+  "role_detail": "ASML Brion · Process Window Control (PWC) — 이천",
+  "location": "이천",
+  "experience": "연수 조건 없음",
+  "english": "영문 이력서 제출",
+  "deadline": null,
+  "tags": [
+    "연차 조건 없음",
+    "석·박사"
+  ],
+  "hook": "노광 장비(스캐너)를 소프트웨어로 최적화하는 ASML Brion 제품을 고객사에 맞춰 주는 직무.\n**경력 연수 조건이 없어요.**",
+  "duties": [
+    {
+      "text": "Brion PWC 제품·SMO 고객 기술 지원",
+      "sub": "레시피 개발, 파라미터 최적화"
+    },
+    {
+      "text": "신제품·신기능 소개로 고객사 도입 확대"
+    },
+    {
+      "text": "제품 기능 분석, 버그 발견·개선 제안"
+    },
+    {
+      "text": "고객사·미국 Brion 본사와 협업"
+    }
+  ],
+  "duties_tip": "PWC는 양산(HVM) 중 스캐너 성능·매칭을 계산으로 관리하는 제품군이에요.",
+  "requirements": [
+    {
+      "text": "석사 또는 박사",
+      "sub": "컴퓨터공학·물리·화학·재료·전자공학"
+    },
+    {
+      "text": "고객 대응·커뮤니케이션 역량",
+      "sub": "주도적·멀티태스킹"
+    },
+    {
+      "text": "Linux/Unix 중급 활용",
+      "sub": "Python 고급 실력은 우대"
+    }
+  ],
+  "requirements_tip": "미국 수출 통제 기술 접근 자격이 필요해요.",
+  "preferred": [],
+  "apply_steps": [
+    {
+      "text": "ASML 채용 사이트 접속",
+      "sub": "asml.com/careers"
+    },
+    {
+      "text": "\"Brion PWC\" 검색",
+      "sub": "J-00360582 (이천)"
+    },
+    {
+      "text": "영문 이력서+자기소개 한 파일 첨부",
+      "sub": "ASML 공고 간 중복 지원 불가"
+    }
+  ],
+  "source": "출처 · ASML 채용 사이트",
+  "short": "ASML · Brion PWC 응용 엔지니어",
+  "link": "https://www.asml.com/en/careers/find-your-job/brion-pwc-fae-field-applicaiton-engineer-j00360582",
+  "caption": "ASML 전산 리소그래피 현장 응용 엔지니어(Brion PWC FAE, Field Application Engineer) · 이천\n\nASML Brion은 전산 리소그래피(Computational Lithography) 솔루션을 만드는 조직이에요. 이 자리는 그중 PWC(Process Window Control) 제품군, 즉 양산(HVM) 중 노광 장비(스캐너) 성능 최적화·장비 간 매칭·이미징 영향 평가를 계산으로 돕는 제품과 SMO(광원-마스크 최적화)를 고객사가 잘 쓰도록 지원해요.\n\n✔ 레시피 개발·파라미터 최적화로 고객 기술 지원\n✔ 신제품·신기능 소개로 고객사 도입 확대\n✔ 제품 기능 분석, 버그 발견·신기능 제안\n✔ 고객사·미국 Brion 본사와 협업\n\n컴퓨터공학·물리·화학·재료·전자공학 석사 또는 박사가 필요하고, 원문에 경력 연수 조건은 적혀 있지 않아요. Linux/Unix 중급 활용, 고객 대응 역량이 필요하고 Python 고급 실력은 우대해요. 미국 수출 통제 기술에 접근할 수 있는 자격이 필요해요. 영문 이력서를 포함한 이력서·자기소개를 한 파일로 첨부하고, ASML 공고 간 중복 지원은 안 돼요. 같은 직무가 화성(동탄) 근무로도 따로 올라와 있어요. 원문에 마감일은 나와 있지 않아요.\n원문: ASML 채용 사이트 (asml.com/careers)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #ASML #리소그래피 #응용엔지니어 #반도체장비 #석사채용 #이천 #엔지니어채용",
+  "slides": 4
+}
