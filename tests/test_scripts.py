@@ -106,6 +106,18 @@ class FetchTest(unittest.TestCase):
         self.assertTrue(j["engineering"])
         self.assertFalse(fetch_jobs.job("asml", "J-1", "Finance Controller", "", "u", "")["engineering"])
 
+    def test_non_engineering_specialists(self):
+        self.assertFalse(fetch_jobs.is_engineering("Account Payable Specialist", "Finance"))
+        self.assertFalse(fetch_jobs.is_engineering("Senior Specialist II, Logistics"))
+        self.assertFalse(fetch_jobs.is_engineering("Process Specialist", "Management Support"))
+        self.assertFalse(fetch_jobs.is_engineering("Senior Account Manager, Consumer Sales"))
+        self.assertTrue(fetch_jobs.is_engineering("Field Application Engineer for Power (HVAC)", "SMD"))
+        self.assertTrue(fetch_jobs.is_engineering("Sales Engineer"))
+        self.assertTrue(fetch_jobs.is_engineering("Foundry Supplier Quality, Senior Staff Engineer", "Sourcing & Reliability Engineering"))
+        self.assertEqual(fetch_jobs.korea_standardized({"standardizedLocations": ["KR", "Seoul,KR", "Changwon-si, Gyeongsangnam-do, KR", "San Diego, CA, US"]}),
+                         ["South Korea", "Seoul", "Changwon-si"])
+        self.assertTrue(fetch_jobs.is_engineering("PhD Researcher Intern, World Foundation Models"))
+
 
 if __name__ == "__main__":
     unittest.main()
