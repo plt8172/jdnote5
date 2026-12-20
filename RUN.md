@@ -5,6 +5,8 @@ Claude는 공고 선별과 한국어 풀이만 맡고, 나머지는 스크립트
 
 1. 준비: `pip install -r requirements.txt` (playwright==1.56.0, 세션에 Chromium 있음)
 2. 수집: `python3 scripts/fetch_jobs.py` → `candidates.json` (커밋하지 않음)
+   - 10개 회사(Lam, AMAT, ASML, Infineon, Synopsys, NVIDIA, Cadence, Micron, Qualcomm, Apple)를 동시에 읽는다.
+     NVIDIA·Cadence(Workday)가 요청을 천천히 받아서 5~8분 걸린다. Bash timeout을 600000ms로 주고 끝날 때까지 기다린다.
    - 한 회사가 실패해도 나머지 결과는 나온다. 실패한 회사는 Slack 보고에 적는다.
 3. 선별 (Claude): `engineering: true`인 새 공고 중에서
    - 신입·주니어가 지원할 수 있는 공고, 최근 게시일, 회사가 겹치지 않게 1~2건 고른다.
