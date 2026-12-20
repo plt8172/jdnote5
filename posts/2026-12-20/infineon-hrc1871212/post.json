@@ -1,0 +1,73 @@
+{
+  "id": "infineon-hrc1871212",
+  "company": "Infineon",
+  "title": "임베디드 시스템\n엔지니어링 인턴",
+  "title_en": "Internship - Embedded Systems Engineering",
+  "role_detail": "Embedded Systems Engineering 인턴 (6개월) — 서울",
+  "location": "서울",
+  "experience": "재학·졸업 인턴",
+  "english": "조건 미기재",
+  "deadline": null,
+  "tags": [
+    "인턴 6개월",
+    "정규직 전환 기회"
+  ],
+  "hook": "MCU·통신 칩을 고객 제품에 적용하도록 돕는 6개월 인턴.\n**수료 후 정규직 전환 검토 기회도 있어요.**",
+  "duties": [
+    {
+      "text": "고객사 설계 적용(design-in) 지원",
+      "sub": "MCU, 보안 MCU, 커넥티비티 솔루션"
+    },
+    {
+      "text": "HW·SW 테스트·디버깅 지원",
+      "sub": "선배 엔지니어 지도 아래"
+    },
+    {
+      "text": "고객 기술 미팅·시연·교육 지원"
+    },
+    {
+      "text": "국내·글로벌 엔지니어 팀과 협업"
+    }
+  ],
+  "duties_tip": "design-in은 우리 칩이 고객 제품 설계에 들어가도록 돕는 일이에요.",
+  "requirements": [
+    {
+      "text": "학사 이상 재학 또는 최근 졸업",
+      "sub": "전기·전자·컴퓨터공학, 컴퓨터과학 등"
+    },
+    {
+      "text": "C 등 프로그래밍 기초"
+    },
+    {
+      "text": "임베디드·MCU·Arm 구조 기초"
+    }
+  ],
+  "requirements_tip": "분석·문제 해결에 관심 있으면 좋고, 조건을 다 못 갖춰도 지원을 권해요.",
+  "preferred": [
+    {
+      "text": "임베디드 OS·드라이버·HW/SW 인터페이스 경험"
+    },
+    {
+      "text": "수업·프로젝트에서의 디버깅 경험",
+      "sub": "소프트웨어·하드웨어·시스템 수준"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Infineon 채용 사이트 접속",
+      "sub": "jobs.infineon.com"
+    },
+    {
+      "text": "\"Embedded Systems Engineering\" 검색",
+      "sub": "HRC1871212 (서울)"
+    },
+    {
+      "text": "온라인으로 지원서 제출"
+    }
+  ],
+  "source": "출처 · Infineon 채용 사이트",
+  "short": "Infineon · 임베디드 인턴",
+  "link": "https://jobs.infineon.com/careers/job/563808972312334",
+  "caption": "Infineon 임베디드 시스템 엔지니어링 인턴(Internship - Embedded Systems Engineering, 6개월) · 서울\n\nInfineon은 전력·IoT 반도체 회사예요. 이 인턴은 선배 엔지니어와 함께 고객사가 마이크로컨트롤러(MCU), 보안 MCU, 커넥티비티 솔루션을 자기 제품 설계에 적용(design-in)하도록 돕고, 하드웨어·소프트웨어 실무를 익혀요.\n\n✔ 고객사 design-in 지원\n✔ 테스트·문제 해결·디버깅 등 HW/SW 기술 지원\n✔ 설계·개발·양산 준비 단계 프로젝트 지원\n✔ 고객 기술 미팅·시연·교육 지원, 글로벌 팀과 협업\n\n전기·전자·컴퓨터공학, 컴퓨터과학 등 학사 이상 재학 중이거나 최근 졸업했으면 지원할 수 있어요. C 등 프로그래밍 기초와 임베디드·MCU·Arm 구조 기초 이해가 필요하고, 임베디드 OS·드라이버 경험과 디버깅 경험은 우대해요. 인턴 수료 후 성과·사업 상황·자리에 따라 정규직 전환이 검토될 수 있어요. 원문에 마감일은 나와 있지 않아요.\n원문: Infineon 채용 사이트 (jobs.infineon.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Infineon #인피니언 #인턴 #임베디드 #MCU #서울 #대학생인턴",
+  "slides": 5
+}

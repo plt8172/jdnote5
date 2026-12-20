@@ -1,0 +1,73 @@
+{
+  "id": "synopsys-104416589712",
+  "company": "Synopsys",
+  "title": "칩 배치·배선\n엔지니어링 인턴",
+  "title_en": "Technical Engineering Internship (P&R)",
+  "role_detail": "Physical Design / Place & Route 인턴 · 20033 — 성남",
+  "location": "성남",
+  "experience": "학부 재학생 인턴",
+  "english": "영어 소통 필요",
+  "deadline": null,
+  "tags": [
+    "인턴",
+    "학부 재학생"
+  ],
+  "hook": "칩 설계 도구 회사에서 P&R을 직접 해 보는 인턴.\n**수업·프로젝트 경험도 인정해요.**",
+  "duties": [
+    {
+      "text": "테스트칩 RTL-to-GDS 구현 실행",
+      "sub": "Fusion Compiler/ICC2로 P&R"
+    },
+    {
+      "text": "타이밍·PPA·DRC 결과 분석·요약"
+    },
+    {
+      "text": "Tcl·Python·Shell로 반복 작업 자동화"
+    },
+    {
+      "text": "엔지니어와 협업, 결과 정리·발표"
+    }
+  ],
+  "duties_tip": "P&R은 소자를 칩 위에 배치하고 선으로 잇는 단계예요.",
+  "requirements": [
+    {
+      "text": "전자·컴퓨터·반도체공학 등 학사 재학",
+      "sub": "졸업 전 학년 우대"
+    },
+    {
+      "text": "디지털 설계·VLSI·P&R 흐름 기초"
+    },
+    {
+      "text": "Tcl·Python·Shell 경험 (수업도 OK)"
+    }
+  ],
+  "requirements_tip": "Linux 사용과 영어 소통도 필요해요.",
+  "preferred": [
+    {
+      "text": "EDA 툴 사용 경험",
+      "sub": "Fusion Compiler, PrimeTime, IC Compiler II (수업·개인 프로젝트 포함)"
+    },
+    {
+      "text": "분석·디버깅 능력, 빠른 학습"
+    }
+  ],
+  "preferred_tip": "인턴 기간은 채용 과정에서 정해지고, 주로 사무실 출근이에요.",
+  "apply_steps": [
+    {
+      "text": "Synopsys 채용 사이트 접속",
+      "sub": "careers.synopsys.com"
+    },
+    {
+      "text": "\"Technical Engineering Internship\" 검색",
+      "sub": "공고 번호 20033 (성남)"
+    },
+    {
+      "text": "온라인으로 지원서 제출"
+    }
+  ],
+  "source": "출처 · Synopsys 채용 사이트",
+  "short": "Synopsys · P&R 인턴",
+  "link": "https://careers.synopsys.com/job/seongnam-si/technical-engineering-internship-physical-design-p-and-r-20033/44408/104416589712",
+  "caption": "Synopsys 반도체 설계 자동배치·배선 엔지니어링 인턴(Technical Engineering Internship, Physical Design / P&R) · 성남\n\nSynopsys는 반도체 설계 소프트웨어(EDA)·IP 회사예요. 이 인턴은 파운드리·고객사 테스트칩 프로젝트에서 RTL-to-GDS 구현 플로우, 특히 배치·배선(P&R, Place & Route)을 Synopsys 툴(Fusion Compiler/ICC2)로 직접 돌려 봐요.\n\n✔ 테스트칩 RTL-to-GDS 구현·P&R 실행\n✔ 타이밍(setup/hold)·PPA(전력·성능·면적)·DRC 결과 분석과 요약\n✔ Tcl·Python·Shell로 반복 작업 자동화\n✔ 파운드리 구현·3DIC 솔루션 팀과 협업, 결과 발표\n\n전자·전기·컴퓨터·반도체공학 등 학사 재학생이 대상이고, 졸업 전 학년을 우대해요. 디지털 설계·VLSI 기초(클록, setup/hold, 기초 STA), Tcl·Python·Shell 스크립트 경험(수업·프로젝트도 인정), Linux 사용, 영어 소통이 필요해요. Fusion Compiler·PrimeTime·IC Compiler II 경험은 플러스예요. 인턴 기간은 채용 과정에서 정해지고, 주로 사무실 출근이에요. 원문에 마감일은 나와 있지 않아요.\n원문: Synopsys 채용 사이트 (careers.synopsys.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Synopsys #인턴 #반도체설계 #PhysicalDesign #EDA #성남 #대학생인턴",
+  "slides": 5
+}
