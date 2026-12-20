@@ -1,0 +1,75 @@
+{
+  "id": "synopsys-103542649344",
+  "company": "Synopsys",
+  "title": "TCAD AI 에이전트\n엔지니어링 인턴",
+  "title_en": "Technical Engineering Internship",
+  "role_detail": "Technical Engineering Internship · 19779 — 성남",
+  "location": "성남",
+  "experience": "대학(원) 재학생",
+  "english": "명시 없음",
+  "deadline": null,
+  "tags": [
+    "인턴",
+    "3개월"
+  ],
+  "hook": "반도체 시뮬레이션(TCAD)에 AI 에이전트를 붙이는 인턴.\n**학부 재학생도 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "TCAD 작업용 AI 에이전트 개발·개선",
+      "sub": "시뮬레이션을 더 쉽고 빠르게"
+    },
+    {
+      "text": "Physics AI 모델·에이전트 성능 실험 설계"
+    },
+    {
+      "text": "ML·LLM으로 소자 설계 문제 해결"
+    },
+    {
+      "text": "데이터 분석, 결과 문서화·팀 공유"
+    }
+  ],
+  "duties_tip": "TCAD는 반도체 공정·소자를 컴퓨터로 시뮬레이션하는 기술이에요.",
+  "requirements": [
+    {
+      "text": "학사·석사·박사 과정 재학 중",
+      "sub": "컴퓨터공학, 전기전자, 물리 등"
+    },
+    {
+      "text": "Python·머신러닝·LLM·AI 에이전트 경험"
+    },
+    {
+      "text": "수치 시뮬레이션 이해"
+    }
+  ],
+  "requirements_tip": "TCAD 지식은 있으면 좋지만 필수는 아니에요.",
+  "preferred": [
+    {
+      "text": "실험을 설계하고 결과를 해석하는 능력"
+    },
+    {
+      "text": "새 분야를 배우려는 자세"
+    },
+    {
+      "text": "발견·아이디어를 명확히 문서화"
+    }
+  ],
+  "preferred_tip": "3개월 풀타임, 성남 사무실 출근 우선이에요.",
+  "apply_steps": [
+    {
+      "text": "Synopsys 채용 사이트 접속",
+      "sub": "careers.synopsys.com"
+    },
+    {
+      "text": "\"Technical Engineering Internship\" 검색",
+      "sub": "공고 번호 19779 (성남)"
+    },
+    {
+      "text": "온라인으로 지원서 제출"
+    }
+  ],
+  "source": "출처 · Synopsys 채용 사이트",
+  "short": "Synopsys · TCAD AI 인턴",
+  "link": "https://careers.synopsys.com/job/seongnam-si/technical-engineering-internship-19779/44408/103542649344",
+  "caption": "Synopsys TCAD AI 에이전트 엔지니어링 인턴(Technical Engineering Internship, 19779) · 성남\n\nSynopsys는 반도체 설계 소프트웨어(EDA)·IP 회사예요. 이 인턴은 반도체 공정·소자 시뮬레이션(TCAD)을 더 쉽게 돌릴 수 있도록 AI 에이전트를 만들고 개선해요.\n\n✔ TCAD 작업용 AI 에이전트 개발·성능 개선\n✔ 모델 보정·공정 최적화를 위한 Physics AI 모델·에이전트 실험 설계\n✔ 머신러닝·LLM으로 소자 설계·TCAD 문제 해결\n✔ 데이터 분석, 결과 문서화, 여러 팀과 빠른 협업\n\n컴퓨터공학·전기전자·물리 등 학사·석사·박사 과정 재학생이 대상이에요. Python·머신러닝·LLM·AI 에이전트 실습 경험과 수치 시뮬레이션 이해가 필요하고, TCAD 지식은 있으면 좋지만 필수는 아니에요. 3개월 풀타임 프로그램이고 성남 사무실 출근이 우선이에요(원격은 사전 협의). 원문에 마감일은 나와 있지 않아요.\n원문: Synopsys 채용 사이트 (careers.synopsys.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Synopsys #인턴 #TCAD #AI에이전트 #LLM #성남 #대학생인턴",
+  "slides": 5
+}

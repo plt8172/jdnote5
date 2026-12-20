@@ -1,0 +1,76 @@
+{
+  "id": "cadence-r57220",
+  "company": "Cadence",
+  "title": "칩 백엔드 설계\n애플리케이션 엔지니어",
+  "title_en": "Application Engineer",
+  "role_detail": "Application Engineer · DSG 플랫폼 (R57220) — 경기/서울",
+  "location": "경기/서울",
+  "experience": "경력 1년 이상",
+  "english": "영어 소통 필요",
+  "deadline": null,
+  "tags": [
+    "경력 1년+",
+    "주니어"
+  ],
+  "hook": "반도체 설계 툴 회사에서 고객의 칩 구현을 돕는 엔지니어.\n**경력 1년부터 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "영업팀과 함께 고객 기회 파악",
+      "sub": "Cadence DSG 플랫폼"
+    },
+    {
+      "text": "고객사 기술 평가(벤치마크) 계획·실행"
+    },
+    {
+      "text": "고객 프로젝트 지원, 교육·발표·데모"
+    },
+    {
+      "text": "업무 정리 후 매니저·팀에 공유"
+    }
+  ],
+  "duties_tip": "AE는 설계 툴을 고객이 잘 쓰도록 돕는 기술 담당이에요.",
+  "requirements": [
+    {
+      "text": "디지털 IC 구현 경력 1년 이상",
+      "sub": "floorplan, placement, CTS, routing, STA signoff"
+    },
+    {
+      "text": "Linux와 Tcl 사용 필수"
+    },
+    {
+      "text": "영어 소통, 팀워크와 배우려는 자세"
+    }
+  ],
+  "requirements_tip": "CTS는 클록 신호를 칩 전체에 고르게 퍼뜨리는 단계예요.",
+  "preferred": [
+    {
+      "text": "첨단 공정 배치·배선(P&R) 프로젝트 경험",
+      "sub": "계층 설계, 타이밍·저전력 설계"
+    },
+    {
+      "text": "STA(정적 타이밍 분석) 툴 경험",
+      "sub": "ETS 또는 PrimeTime-SI"
+    },
+    {
+      "text": "RC 추출, LEF 생성 경험"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Cadence 채용 사이트 접속",
+      "sub": "cadence.wd1.myworkdayjobs.com"
+    },
+    {
+      "text": "\"Application Engineer\" 검색",
+      "sub": "공고 번호 R57220"
+    },
+    {
+      "text": "온라인으로 지원서 제출"
+    }
+  ],
+  "source": "출처 · Cadence 채용 사이트",
+  "short": "Cadence · AE",
+  "link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/GYEONGGI-DO-Seoul/Application-Engineer_R57220",
+  "caption": "Cadence 애플리케이션 엔지니어(Application Engineer, R57220) · 경기/서울\n\nCadence는 반도체 설계 소프트웨어(EDA) 회사예요. 이 자리는 Cadence DSG 플랫폼을 쓰는 고객사의 디지털 칩 구현(백엔드)을 기술적으로 돕는 역할이에요.\n\n✔ 영업팀과 함께 고객 기회 파악\n✔ 고객사 기술 평가(벤치마크) 계획·실행\n✔ 고객 프로젝트 지원, 기초·심화 교육, 발표·데모\n✔ 팀원에게 최신 백엔드 기술·툴 전수\n\n디지털 IC 구현(floorplan, power-plan, placement, CTS, routing, SI·STA signoff) 경력 1년 이상, Linux·Tcl 사용이 필수이고 영어 소통이 필요해요. 첨단 공정 계층·타이밍·저전력 P&R 프로젝트, ETS·PrimeTime-SI, RC 추출, LEF 생성 경험은 플러스예요. 원문에 마감일은 나와 있지 않아요.\n원문: Cadence 채용 사이트\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Cadence #반도체설계 #PhysicalDesign #EDA #애플리케이션엔지니어 #주니어채용",
+  "slides": 5
+}
