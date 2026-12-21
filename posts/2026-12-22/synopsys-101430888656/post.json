@@ -1,0 +1,77 @@
+{
+  "id": "synopsys-101430888656",
+  "company": "Synopsys",
+  "title": "칩 사인오프 검증\n기술지원 엔지니어",
+  "title_en": "Applications Engineering, Engineer",
+  "role_detail": "Applications Engineering, Engineer · 19019 — 성남",
+  "location": "성남",
+  "experience": "신입~약 2년",
+  "english": "영어 우대",
+  "deadline": null,
+  "tags": [
+    "신입 OK",
+    "주니어"
+  ],
+  "hook": "칩 제조 전 마지막 검증을 돕는 엔지니어.\n**신입 졸업생도 환영해요.**",
+  "duties": [
+    {
+      "text": "고객 설계팀 기술 지원",
+      "sub": "검증 툴 ICV, 추출 툴 StarRC"
+    },
+    {
+      "text": "물리 검증·기생 추출 문제 해결"
+    },
+    {
+      "text": "검증 방법론 개선, 고객 교육 보조"
+    },
+    {
+      "text": "R&D팀과 문제 재현·수정 확인"
+    }
+  ],
+  "duties_tip": "사인오프(signoff)는 칩 제조 전 설계를 최종 확인하는 단계예요.",
+  "requirements": [
+    {
+      "text": "신입~약 2년, 학사 또는 석사",
+      "sub": "전기·전자·컴퓨터공학 등"
+    },
+    {
+      "text": "물리 검증·기생 추출 기초 지식",
+      "sub": "EDA(설계 자동화) 툴 사용 경험"
+    },
+    {
+      "text": "Linux/Unix, Tcl 또는 Python"
+    }
+  ],
+  "requirements_tip": "기생 추출은 배선에 생기는 저항·용량을 뽑아내는 작업이에요.",
+  "preferred": [
+    {
+      "text": "ICV 또는 StarRC를 직접 써 본 경험"
+    },
+    {
+      "text": "한국어 소통 능력",
+      "sub": "고객 대응"
+    },
+    {
+      "text": "영어 소통 능력",
+      "sub": "해외 사업부·R&D팀 협업"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Synopsys 채용 사이트 접속",
+      "sub": "careers.synopsys.com"
+    },
+    {
+      "text": "\"Applications Engineering, Engineer\" 검색",
+      "sub": "Job ID 19019 (성남)"
+    },
+    {
+      "text": "온라인으로 지원서 제출"
+    }
+  ],
+  "source": "출처 · Synopsys 채용 사이트",
+  "short": "Synopsys · AE",
+  "link": "https://careers.synopsys.com/job/seongnam-si/applications-engineering-engineer/44408/101430888656",
+  "caption": "Synopsys 애플리케이션 엔지니어(Applications Engineering, Engineer, Job ID 19019) · 성남\n\nSynopsys의 물리 검증 툴 ICV와 기생 성분 추출 툴 StarRC를 쓰는 고객 설계팀을 돕는 자리예요. 칩을 제조로 넘기기 전 최종 확인 단계인 사인오프(signoff)를 다뤄요.\n\n✔ ICV·StarRC 고객 기술 지원, 문제 디버깅\n✔ 검증·추출 방법론 개선\n✔ 고객 교육 보조, 해결 사례 문서화\n✔ Synopsys R&D팀과 문제 재현·수정 확인\n\n신입부터 관련 경력 약 2년까지가 대상이고, 신입 졸업생 지원도 환영한다고 적혀 있어요. 전기·전자·컴퓨터공학 등 학사 또는 석사, 물리 검증·기생 추출 기초 지식과 EDA 툴 사용 경험, Linux/Unix와 Tcl·Python 같은 스크립트 활용이 필요해요. ICV·StarRC 사용 경험과 한국어·영어 소통 능력은 우대해요. 원문에 마감일은 나와 있지 않아요.\n원문: Synopsys 채용 사이트 (careers.synopsys.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Synopsys #반도체설계 #EDA #물리검증 #애플리케이션엔지니어 #신입채용 #주니어채용",
+  "slides": 5
+}
