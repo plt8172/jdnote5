@@ -1,0 +1,79 @@
+{
+  "id": "asml-j-00361400",
+  "company": "ASML",
+  "title": "마스크 OPC\n현장 응용 엔지니어",
+  "title_en": "Brion Field Application Engineer_OPC",
+  "role_detail": "ASML Brion · OPC (J-00361400) — 화성",
+  "location": "화성",
+  "experience": "석사 신입 가능",
+  "english": "영어 소통 필요",
+  "deadline": null,
+  "tags": [
+    "신입 OK",
+    "석사 이상"
+  ],
+  "hook": "메모리·파운드리 고객의 마스크 보정(OPC)을 돕는 자리.\n**석사 이상이면 신입도 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "마스크 OPC 흐름·솔루션 개발"
+    },
+    {
+      "text": "고객사의 Brion 제품 활용 지원",
+      "sub": "레시피 작성, 파라미터 최적화"
+    },
+    {
+      "text": "새 기능 정의, 버그 발견·개선 제안"
+    },
+    {
+      "text": "고객사·미국 Brion 본사와 기술 소통"
+    }
+  ],
+  "duties_tip": "OPC(광 근접 보정)는 노광 때 생기는 모양 왜곡을 미리 보정하는 기술이에요.",
+  "requirements": [
+    {
+      "text": "신입 석사 이상, 경력 학사+3년",
+      "sub": "물리·물리화학·전기전자·컴퓨터"
+    },
+    {
+      "text": "노광·계측 경험, OPC 지식"
+    },
+    {
+      "text": "영어 말하기·쓰기 소통"
+    }
+  ],
+  "requirements_tip": "미국 수출 통제 기술 접근 자격이 필요해요.",
+  "preferred": [
+    {
+      "text": "노광 또는 OPC 모델 개발 경험"
+    },
+    {
+      "text": "디자인 룰(DRC) 경험",
+      "sub": "DRC는 설계 규칙 검사"
+    },
+    {
+      "text": "C/C++·Python·MatLab·Perl"
+    },
+    {
+      "text": "새 기술을 배우고 탐구하는 능력"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "ASML 채용 사이트 접속",
+      "sub": "asml.com/careers"
+    },
+    {
+      "text": "\"Brion OPC\" 검색",
+      "sub": "J-00361400 (화성)"
+    },
+    {
+      "text": "국·영문 이력서·자기소개서 제출",
+      "sub": "하나의 PDF로, 신입은 성적증명서 필수"
+    }
+  ],
+  "source": "출처 · ASML 채용 사이트",
+  "short": "ASML · OPC 응용 엔지니어",
+  "link": "https://www.asml.com/en/careers/find-your-job/brion-field-application-engineer-opc-j00361400",
+  "caption": "ASML OPC 현장 응용 엔지니어(Brion Field Application Engineer_OPC) · 화성\n\n메모리·파운드리 고객이 ASML Brion의 OPC(광 근접 보정, Optical Proximity Correction) 제품을 잘 쓰도록 돕는 자리예요. OPC는 노광 때 생기는 회로 모양의 왜곡을 미리 보정하는 기술이에요.\n\n✔ 패터닝 공정용 마스크 OPC 흐름·솔루션 개발\n✔ 레시피 작성·파라미터 최적화로 고객 지원\n✔ 새 기능 정의, 버그 발견·개선 제안\n✔ 고객사·미국 Brion 본사와 기술 소통\n\n신입은 석사 이상, 경력은 학사에 3년 이상 경력이면 지원할 수 있어요. 전공은 물리·물리화학·전기전자·컴퓨터공학이에요. 노광·계측 공정 경험, OPC 지식, 영어 소통 능력이 필요하고 C/C++·Python·MatLab·Perl은 우대해요. 미국 수출 통제 기술에 접근할 수 있는 자격도 필요해요.\n\n국·영문 이력서와 자기소개서를 하나의 PDF로 제출하고, 신입은 성적증명서를 꼭 내야 해요. 원문에 마감일은 나와 있지 않아요.\n원문: ASML 채용 사이트 (asml.com/careers)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #ASML #리소그래피 #OPC #응용엔지니어 #신입채용 #석사채용 #엔지니어채용",
+  "slides": 5
+}
