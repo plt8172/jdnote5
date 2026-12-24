@@ -1,0 +1,78 @@
+{
+  "id": "synopsys-101424198448",
+  "company": "Synopsys",
+  "title": "자동차 광학\n시뮬레이션 엔지니어",
+  "title_en": "Applications Engineering, Sr Engineer",
+  "role_detail": "Applications Engineering, Sr Engineer — 서울",
+  "location": "서울",
+  "experience": "경력 1~3년",
+  "english": "업무 수준 영어",
+  "deadline": null,
+  "tags": [
+    "경력 1~3년",
+    "석사"
+  ],
+  "hook": "자동차 조명·카메라·라이다의 광학 설계를 돕는 직무.\n**석사에 관련 경력 1~3년이면 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "자동차 회사의 광학 시뮬레이션 지원",
+      "sub": "조명·카메라·HUD·라이다(LiDAR)·ADAS"
+    },
+    {
+      "text": "기술 검증(PoC)과 성능 비교 주도"
+    },
+    {
+      "text": "고객 워크숍·교육·세미나 진행"
+    },
+    {
+      "text": "AI를 활용한 설계·자동화 흐름 개발"
+    }
+  ],
+  "duties_tip": "HUD는 앞유리에 주행 정보를 띄우는 장치, ADAS는 운전자 보조 시스템이에요.",
+  "requirements": [
+    {
+      "text": "석사 학위",
+      "sub": "전기·물리·광학 등 관련 전공"
+    },
+    {
+      "text": "자동차 광학 개발 경력 1~3년"
+    },
+    {
+      "text": "Zemax·Speos 등 광학 도구 실무 경험"
+    },
+    {
+      "text": "Python·MATLAB·C++ 등 활용"
+    },
+    {
+      "text": "업무 수준의 영어"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "포토닉스 시뮬레이션 도구 경험",
+      "sub": "Lumerical 등"
+    },
+    {
+      "text": "기계 시뮬레이션 도구 경험",
+      "sub": "Ansys 등"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Synopsys 채용 사이트 접속",
+      "sub": "careers.synopsys.com"
+    },
+    {
+      "text": "\"Applications Engineering, Sr Engineer\" 검색",
+      "sub": "근무지 Seoul, 자동차 광학 공고인지 확인"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Synopsys 채용 사이트",
+  "short": "Synopsys · 자동차 광학 AE",
+  "link": "https://careers.synopsys.com/job/seoul/applications-engineering-sr-engineer/44408/101424198448",
+  "caption": "Synopsys 자동차 광학 시뮬레이션 엔지니어(Applications Engineering, Sr Engineer) · 서울\n\n국내 자동차 회사와 부품사가 조명·카메라·센서를 설계할 때 광학 시뮬레이션을 잘 쓰도록 돕는 직무예요.\n\n✔ 외장·실내 조명, 카메라, HUD, 라이다(LiDAR), 운전자 보조 시스템(ADAS) 광학 시뮬레이션 지원\n✔ 기술 검증(PoC)과 성능 비교(벤치마크) 주도\n✔ 고객 워크숍·교육·기술 세미나 진행\n✔ AI를 활용한 설계 탐색·시뮬레이션 자동화 흐름 개발\n\n전기·물리·광학·포토닉스 등 관련 분야 석사에, 자동차 광학 시스템 개발 경력 1~3년이 조건이에요. Zemax·Speos·AVx 같은 광학 도구 실무 경험과 Python·MATLAB·C++ 등 스크립트 활용 능력, 업무 수준의 영어가 필요해요. Lumerical·Ansys 같은 도구 경험은 우대해요.\n\n원문에 마감일은 나와 있지 않아요.\n원문: Synopsys 채용 사이트 (careers.synopsys.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Synopsys #시놉시스 #광학엔지니어 #광학시뮬레이션 #자율주행 #ADAS #자동차엔지니어 #서울",
+  "slides": 5
+}
