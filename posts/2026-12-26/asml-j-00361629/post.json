@@ -1,0 +1,79 @@
+{
+  "id": "asml-j-00361629",
+  "company": "ASML",
+  "title": "클라우드 인프라\n기술지원 엔지니어",
+  "title_en": "VCP (Virtual Computing Platform) CS Engineer",
+  "role_detail": "VCP CS Engineer (J-00361629) — 화성",
+  "location": "화성",
+  "experience": "2~4년 우대",
+  "english": "본사와 영어 소통",
+  "deadline": null,
+  "tags": [
+    "경력 2~4년 우대",
+    "비전공 가능"
+  ],
+  "hook": "ASML의 가상 컴퓨팅 플랫폼(VCP) 운영을 돕는 직무.\n**관련 경험이 있으면 비전공자도 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "클라우드·가상 인프라 운영 조율"
+    },
+    {
+      "text": "시스템 점검과 업그레이드 지원"
+    },
+    {
+      "text": "고객 기술 문의 대응과 이슈 추적"
+    },
+    {
+      "text": "장애 분석과 문제 해결 조율",
+      "sub": "서버·가상화·쿠버네티스·저장장치·네트워크"
+    }
+  ],
+  "duties_tip": "쿠버네티스(Kubernetes)는 여러 서버의 앱을 관리해 주는 도구예요.",
+  "requirements": [
+    {
+      "text": "리눅스 운영체제 이해"
+    },
+    {
+      "text": "가상화·쿠버네티스·컨테이너 지식"
+    },
+    {
+      "text": "클라우드 인프라와 서버 구조 이해"
+    },
+    {
+      "text": "TCP/IP 네트워크 기초와 문제 해결"
+    },
+    {
+      "text": "영어 소통과 고객 지원 경험"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "컴퓨터·소프트웨어·IT 관련 학사",
+      "sub": "비전공자는 서버·클라우드 등 관련 경험 필요"
+    },
+    {
+      "text": "관련 경력 2~4년"
+    },
+    {
+      "text": "VMware 가상화 환경 지식"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "ASML 채용 사이트 접속",
+      "sub": "asml.com/careers"
+    },
+    {
+      "text": "\"VCP CS Engineer\" 검색",
+      "sub": "J-00361629 (화성)"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · ASML 채용 사이트",
+  "short": "ASML · VCP 엔지니어",
+  "link": "https://www.asml.com/en/careers/find-your-job/vcp-virtual-computing-platform-cs-engineer-j00361629",
+  "caption": "ASML 클라우드 인프라 기술지원 엔지니어(VCP CS Engineer) · 화성\n\nASML의 가상 컴퓨팅 플랫폼(VCP, Virtual Computing Platform)이 안정적으로 돌아가도록 고객과 본사, 글로벌 지원 팀 사이를 조율하는 직무예요.\n\n✔ 클라우드·가상 인프라 일상 운영 조율과 상태 점검\n✔ 시스템 업그레이드·이전·유지보수·성능 개선 지원\n✔ 고객 기술 문의 대응, 이슈를 해결까지 추적\n✔ 서버·가상화·쿠버네티스·저장장치·네트워크 장애 분석과 해결 조율\n✔ 영어 기술 보고서·문서·발표 자료 작성\n\n리눅스, 가상화, 쿠버네티스(Kubernetes)·컨테이너, 서버·네트워크 기초 지식과 영어 소통 능력이 필요해요. 컴퓨터·소프트웨어·IT 관련 학사와 경력 2~4년은 우대 조건이고, 서버 인프라 관리·클라우드 운영·기술 조율 경험이 있으면 비전공자도 검토 대상이에요.\n\n미국 수출관리규정(EAR) 대상 기술을 다루는 직무라, 근무 전에 접근 자격이 확인돼야 해요. 원문에 마감일은 나와 있지 않아요.\n원문: ASML 채용 사이트 (asml.com/careers)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #ASML #클라우드엔지니어 #인프라엔지니어 #쿠버네티스 #리눅스 #IT취업 #비전공자취업 #화성",
+  "slides": 5
+}
