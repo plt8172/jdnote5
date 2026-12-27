@@ -1,0 +1,69 @@
+{
+  "id": "synopsys-102448659760",
+  "company": "Synopsys",
+  "title": "반도체 IP\n레이아웃 엔지니어",
+  "title_en": "Layout Design, Staff Engineer",
+  "role_detail": "Layout Design · SerDes PHY IP — 성남",
+  "location": "성남",
+  "experience": "경력 2년 이상",
+  "english": "영어 요건 미기재",
+  "deadline": null,
+  "tags": [
+    "경력 2년 이상",
+    "학사·석사"
+  ],
+  "hook": "고속 통신 회로(SerDes)를 실제 칩 도면으로 그리는 직무.\n**레이아웃 경력 2년 이상이 필요해요.**",
+  "duties": [
+    {
+      "text": "차세대 SerDes IP 레이아웃 개발"
+    },
+    {
+      "text": "배치 계획(floorplan)과 배선(routing)"
+    },
+    {
+      "text": "물리 검증으로 품질 확인",
+      "sub": "설계 규칙 검사(DRC)·회로도 비교(LVS) 등"
+    },
+    {
+      "text": "레이아웃 문제 분석과 디버깅"
+    }
+  ],
+  "duties_tip": "SerDes는 데이터를 한 줄로 바꿔 빠르게 주고받는 회로예요.",
+  "requirements": [
+    {
+      "text": "관련 전공 학사 또는 석사"
+    },
+    {
+      "text": "레이아웃 경력 2년 이상"
+    },
+    {
+      "text": "DRC·LVS 등 물리 검증 능숙"
+    },
+    {
+      "text": "7nm 이하 공정 기술 이해",
+      "sub": "CMOS·FinFET·GAA"
+    },
+    {
+      "text": "매칭·ESD·래치업 등 경험"
+    }
+  ],
+  "preferred": [],
+  "apply_steps": [
+    {
+      "text": "Synopsys 채용 사이트 접속",
+      "sub": "careers.synopsys.com"
+    },
+    {
+      "text": "\"Layout Design, Staff Engineer\" 검색",
+      "sub": "근무지 Seongnam-si"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Synopsys 채용 사이트",
+  "short": "Synopsys · 레이아웃 엔지니어",
+  "link": "https://careers.synopsys.com/job/seongnam-si/layout-design-staff-engineer/44408/102448659760",
+  "caption": "Synopsys 반도체 IP 레이아웃 엔지니어(Layout Design, Staff Engineer) · 성남\n\n데이터를 빠르게 주고받는 고속 통신 회로 SerDes IP를 실제 칩 도면(레이아웃, Layout)으로 만드는 직무예요. IP는 칩에 넣어 쓰는 설계 블록을 말해요.\n\n✔ 차세대 SerDes IP 레이아웃 개발\n✔ 배치 계획(floorplan)·배선(routing)·물리 검증\n✔ DRC·LVS·ERC·Antenna 등 검증 기준과 일정 준수\n✔ 레이아웃 문제 분석과 디버깅\n✔ 여러 팀과 협업, 레이아웃 기법·작업 방식 개선\n\n관련 전공 학사 또는 석사에 레이아웃 개발·검증 경력 2년 이상이 조건이에요. 7nm 이하 CMOS·FinFET·GAA 공정에 대한 이해와 레이아웃 매칭, ESD(정전기 방전), 래치업(latch-up), EMIR, DFM, LEF 생성 경험도 필요해요. 직함은 Staff Engineer지만 원문에 적힌 경력 조건은 2년 이상이에요.\n\n원문에 우대 사항과 마감일은 따로 나와 있지 않아요.\n원문: Synopsys 채용 사이트 (careers.synopsys.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Synopsys #시놉시스 #레이아웃엔지니어 #반도체설계 #SerDes #IP설계 #경력채용 #성남",
+  "slides": 4
+}

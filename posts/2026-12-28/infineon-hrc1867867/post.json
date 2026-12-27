@@ -1,0 +1,82 @@
+{
+  "id": "infineon-hrc1867867",
+  "company": "Infineon",
+  "title": "가전용 전력반도체\n기술지원 엔지니어",
+  "title_en": "Field Application Engineer for Power (Home Appliance)",
+  "role_detail": "Field Application Engineer (FAE) · 가전(Home Appliance) — 창원",
+  "location": "창원",
+  "experience": "경력 0~1년",
+  "english": "영어 소통 능력",
+  "deadline": null,
+  "tags": [
+    "경력 0~1년",
+    "학사 이상"
+  ],
+  "hook": "고객사가 전력반도체를 제품에 쓰도록 돕는 기술 직무.\n**요구 경력이 0~1년이에요.**",
+  "duties": [
+    {
+      "text": "산업용 전력반도체의 고객 제품 채택 추진",
+      "sub": "영업·마케팅·응용 엔지니어와 협업"
+    },
+    {
+      "text": "제품 선택 지원과 기술 문제 해결"
+    },
+    {
+      "text": "고객 대상 제품 사용법 교육"
+    },
+    {
+      "text": "기술 문서·응용 자료 작성"
+    }
+  ],
+  "duties_tip": "FAE는 고객사 가까이에서 제품 적용을 돕는 엔지니어예요.",
+  "requirements": [
+    {
+      "text": "전자·전기공학 학사 이상"
+    },
+    {
+      "text": "경력 0~1년",
+      "sub": "전력전자 설계 또는 전력반도체 응용"
+    },
+    {
+      "text": "전력반도체·전력전자 기초 이해"
+    },
+    {
+      "text": "모터 제어용 MCU 지식"
+    },
+    {
+      "text": "영어 소통·발표 능력"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "인버터 제어 가전 개발 경험"
+    },
+    {
+      "text": "3상 모터 구동 개발 경험"
+    },
+    {
+      "text": "산업용 전원 장치 개발 경험"
+    },
+    {
+      "text": "태양광 인버터 개발 경험"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Infineon 채용 사이트 접속",
+      "sub": "jobs.infineon.com"
+    },
+    {
+      "text": "\"Field Application Engineer\" 검색",
+      "sub": "Power (Home Appliance) · 창원 · HRC1867867"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Infineon 채용 사이트",
+  "short": "Infineon · 가전 전력반도체 FAE",
+  "link": "https://jobs.infineon.com/careers/job/563808972296204",
+  "caption": "Infineon 가전용 전력반도체 기술지원 엔지니어(Field Application Engineer for Power, Home Appliance) · 창원\n\n고객사가 산업용 전력반도체를 제품에 채택하도록 기술로 돕는 직무예요. 공고 제목의 Home Appliance는 가전을 뜻해요.\n\n✔ 영업·마케팅·응용 엔지니어와 함께 고객 제품 채택(design-in/win) 추진\n✔ 제품 선택 지원, 기술 문제 해결\n✔ 고객 대상 제품 교육\n✔ 고객의 응용 동향을 파악해 제품 로드맵 수립 지원\n✔ 기술 문서·응용 자료(application note)·교육 자료 작성\n\n전자·전기공학 학사 이상에, 전력전자 설계 또는 전력반도체 응용 경력 0~1년이 조건이에요. IGBT·SiC·GaN 같은 전력반도체와 전력전자 기초, 모터 제어용 MCU 지식, 영어 소통 능력도 필요해요. 인버터 제어 가전·3상 모터 구동·산업용 전원·태양광 인버터 개발 경험은 우대해요.\n\n며칠 전 소개한 서울 근무 HVAC(냉난방공조) 공고와는 별개의 공고예요. 원문에는 모든 요건을 채우지 못해도 지원을 권한다고 적혀 있어요. 마감일은 나와 있지 않아요.\n원문: Infineon 채용 사이트 (jobs.infineon.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Infineon #인피니언 #FAE #전력반도체 #전력전자 #전기전자 #신입채용 #창원",
+  "slides": 5
+}
