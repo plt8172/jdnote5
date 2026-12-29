@@ -1,0 +1,74 @@
+{
+  "id": "qualcomm-3090530",
+  "company": "Qualcomm",
+  "title": "임베디드 전력\nSW 엔지니어",
+  "title_en": "Embedded S/W Power Applications Engineering",
+  "role_detail": "(Welcome New Grade) Software Applications Engineering — Gyeonggi-do",
+  "location": "경기",
+  "experience": "신입 환영",
+  "english": "영어 요건 미기재",
+  "deadline": null,
+  "tags": [
+    "신입 환영",
+    "학사 이상"
+  ],
+  "hook": "기기가 전력을 덜 쓰도록 소프트웨어를 최적화하는 직무.\n**공고 제목에 신입 환영이 적혀 있어요.**",
+  "duties": [
+    {
+      "text": "임베디드 기기의 전력 관리 SW 설계·개발"
+    },
+    {
+      "text": "사용 상황별 전력 측정·분석",
+      "sub": "저전력 모드·브라우저·오디오·비디오 등"
+    },
+    {
+      "text": "성능 지표 측정·수집 도구 개발"
+    },
+    {
+      "text": "여러 팀과 전력 절감 방안 설계·구현"
+    }
+  ],
+  "duties_tip": "이 중 일부 또는 전부를 맡게 돼요.",
+  "requirements": [
+    {
+      "text": "공학·컴퓨터과학 등 관련 전공 학사"
+    },
+    {
+      "text": "C, Python, 리눅스(Linux) 경험"
+    },
+    {
+      "text": "임베디드 소프트웨어 경험"
+    },
+    {
+      "text": "고객·여러 팀과의 소통 능력",
+      "sub": "퀄컴 고객과 계속 소통하는 자리"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "석사 학위 선호",
+      "sub": "소프트웨어·전기공학·컴퓨터과학"
+    },
+    {
+      "text": "하드웨어 회로도 분석에 대한 이해"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Qualcomm 채용 사이트 접속",
+      "sub": "careers.qualcomm.com"
+    },
+    {
+      "text": "\"Embedded S/W Power Applications\" 검색",
+      "sub": "공고 번호 3090530"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Qualcomm 채용 사이트",
+  "short": "Qualcomm · Power SW",
+  "link": "https://careers.qualcomm.com/careers/job/446718363393",
+  "caption": "Qualcomm(퀄컴) 임베디드 전력 소프트웨어 엔지니어 · 경기도\n\n저전력 모드, 브라우저, 오디오, 비디오, 그래픽 등 여러 사용 상황에서 시스템 전력을 최적화하는 직무예요. 공고 제목에 신입 환영(Welcome New Grade)이 적혀 있어요.\n\n✔ 임베디드 기기의 전력 관리 소프트웨어 구조 설계·개발\n✔ Android, Linux, Windows, WearOS 중 하나 이상의 운영체제 사용\n✔ 사용 상황별 전력을 측정하고 특성 분석\n✔ 성능 지표 측정·수집 도구 작성과 개선\n✔ 시스템·하드웨어·소프트웨어 엔지니어와 전력 절감 방안 설계·구현\n\n지원 조건\n· 공학·정보시스템·컴퓨터과학 등 관련 전공 학사\n· C, Python, 리눅스, 임베디드 소프트웨어 경험\n· 프로그래밍·분석·문제 해결 능력\n· 고객, 여러 팀과의 소통 능력\n\n석사를 선호하고, 하드웨어 회로도 분석을 잘 이해하면 플러스예요.\n\n원문에 마감일은 나와 있지 않아요.\n원문: Qualcomm 채용 사이트 (careers.qualcomm.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Qualcomm #퀄컴 #임베디드 #소프트웨어엔지니어 #신입채용 #저전력 #Linux",
+  "slides": 5
+}
