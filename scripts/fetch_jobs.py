@@ -30,6 +30,7 @@ import argparse
 import html
 import json
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -257,19 +258,25 @@ class RateLimited(RuntimeError):
 
 
 def fetch_json(url: str, body: dict | None = None, timeout: int = 30, retries: int = 2):
-    data = json.dumps(body).encode() if body is not None else None
-    headers = {"User-Agent": USER_AGENT, "Accept": "application/json", "Content-Type": "application/json"}
+    # Workday 앞단의 Cloudflare가 Python urllib 연결은 첫 요청부터 429로 막는다 (2026-12 확인).
+    # curl은 같은 헤더로도 통과하므로 Workday 요청은 curl로 보낸다.
+    command = ["curl", "-sS", "--compressed", "--max-time", str(timeout), "-w", "\n%{http_code}",
+               "-H", f"User-Agent: {USER_AGENT}", "-H", "Accept: application/json"]
+    if body is not None:
+        command += ["-X", "POST", "-H", "Content-Type: application/json", "--data-binary", json.dumps(body)]
+    command.append(url)
     for attempt in range(retries + 1):
         time.sleep(WORKDAY_PAUSE)
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=timeout) as response:
-                return json.loads(response.read().decode("utf-8", errors="replace"))
-        except (urllib.error.URLError, TimeoutError) as error:
-            if getattr(error, "code", None) == 429:
-                raise RateLimited(f"{url}: {error}") from error
-            if attempt == retries:
-                raise RuntimeError(f"{url}: {error}") from error
-            time.sleep(3 * (attempt + 1))
+        result = subprocess.run(command, capture_output=True, text=True)
+        text, _, code = result.stdout.rpartition("\n")
+        if result.returncode == 0 and code == "200":
+            return json.loads(text)
+        if code == "429":
+            raise RateLimited(f"{url}: HTTP 429")
+        error = f"HTTP {code}" if result.returncode == 0 else result.stderr.strip()[:200]
+        if attempt == retries:
+            raise RuntimeError(f"{url}: {error}")
+        time.sleep(3 * (attempt + 1))
     raise AssertionError("unreachable")
 
 
