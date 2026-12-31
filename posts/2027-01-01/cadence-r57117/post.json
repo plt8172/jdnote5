@@ -1,0 +1,75 @@
+{
+  "id": "cadence-r57117",
+  "company": "Cadence",
+  "title": "반도체 설계 SW\n개발 엔지니어",
+  "title_en": "Software Engineer II - Innovus",
+  "role_detail": "Innovus 배선(routing) 엔진 개발",
+  "location": "경기/서울",
+  "experience": "경력 1년 이상",
+  "english": "영어 능숙",
+  "deadline": null,
+  "tags": [
+    "석사 1년 이상",
+    "학사 3년 이상"
+  ],
+  "hook": "칩 설계 SW Innovus의 배선(routing) 엔진을 개선하는 직무.\n**석사는 관련 경력 1년부터 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "배선(routing) 알고리즘과 코드 개선",
+      "sub": "성능·전력·면적·실행 시간을 더 좋게"
+    },
+    {
+      "text": "상세·전역 배선 엔진 개선",
+      "sub": "detailed / global routing"
+    },
+    {
+      "text": "고객 요청 분석과 디버깅",
+      "sub": "Innovus NanoRoute 관련"
+    },
+    {
+      "text": "S2 이하 공정 기술 지원"
+    }
+  ],
+  "requirements": [
+    {
+      "text": "컴퓨터공학 또는 전기공학 전공"
+    },
+    {
+      "text": "학사는 관련 경력 3년 이상",
+      "sub": "석사는 1년 이상도 가능"
+    },
+    {
+      "text": "능숙한 영어"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "리눅스에서 C++ 프로그램 개발·유지보수",
+      "sub": "업계 실무 경험"
+    },
+    {
+      "text": "자료구조·알고리즘·소프트웨어 설계 능력"
+    },
+    {
+      "text": "반도체 기초 지식"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Cadence 채용 사이트 접속",
+      "sub": "cadence.wd1.myworkdayjobs.com"
+    },
+    {
+      "text": "\"Software Engineer II - Innovus\" 검색",
+      "sub": "공고 번호 R57117"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Cadence 채용 사이트",
+  "short": "Cadence · Innovus SW",
+  "link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/GYEONGGI-DO-Seoul/Software-Engineer-II---Innovus_R57117",
+  "caption": "Cadence 반도체 설계 소프트웨어 개발 엔지니어(Software Engineer II - Innovus) · 경기/서울\n\n칩 설계 소프트웨어 Innovus에서 배선(routing) 엔진을 개선하는 직무예요.\n\n✔ 성능·전력·면적·실행 시간을 개선하는 배선 알고리즘과 코드 개선\n✔ 상세(detailed)·전역(global) 배선 엔진 개선\n✔ Innovus NanoRoute 관련 고객 요청 분석과 디버깅\n✔ S2 이하 공정 기술 지원\n\n지원 조건\n· 컴퓨터공학 또는 전기공학 학사 + 관련 경력 3년 이상\n· 석사는 관련 경력 1년 이상도 가능\n· 능숙한 영어\n\n리눅스 환경에서 C++ 프로그램을 개발·유지보수한 업계 경험, 자료구조·알고리즘·소프트웨어 설계 능력, 반도체 기초 지식이 있으면 유리해요.\n\n원문에 마감일은 나와 있지 않아요.\n원문: Cadence 채용 사이트 (cadence.wd1.myworkdayjobs.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Cadence #케이던스 #소프트웨어엔지니어 #EDA #Cpp #알고리즘 #반도체설계",
+  "slides": 5
+}
