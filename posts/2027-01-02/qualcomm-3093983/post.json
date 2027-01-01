@@ -1,0 +1,81 @@
+{
+  "id": "qualcomm-3093983",
+  "company": "Qualcomm",
+  "title": "AI 모델 경량화\n연구 인턴",
+  "title_en": "Intern – AI Model Efficiency (Quantization)",
+  "role_detail": "System/Research Engineer · SW 인턴 — 서울",
+  "location": "서울",
+  "experience": "재학생 인턴",
+  "english": "영어 요건 미기재",
+  "deadline": null,
+  "tags": [
+    "학부생 OK",
+    "석·박사 재학생 OK"
+  ],
+  "hook": "AI 모델을 기기에서 가볍게 돌리는 양자화 기술을 다루는 인턴.\n**학사 과정 재학생도 지원할 수 있어요.**",
+  "duties": [
+    {
+      "text": "저비트 양자화(quantization) 구현·개선",
+      "sub": "PTQ / QAT 방식, 다양한 AI 모델 대상"
+    },
+    {
+      "text": "정확도와 기기 성능 측정",
+      "sub": "지연 시간·처리량·메모리"
+    },
+    {
+      "text": "추론 커널·모델 압축 기법 시제품 제작"
+    },
+    {
+      "text": "연구 결과 정리와 팀 발표"
+    }
+  ],
+  "duties_tip": "샌디에이고·암스테르담 등 해외 팀과 협업해요.",
+  "requirements": [
+    {
+      "text": "학사·석사·박사 과정 재학 중",
+      "sub": "컴퓨터공학·전기공학 또는 관련 전공"
+    },
+    {
+      "text": "능숙한 Python"
+    },
+    {
+      "text": "딥러닝 프레임워크 사용 경험",
+      "sub": "PyTorch 등"
+    },
+    {
+      "text": "문제 해결·디버깅 능력"
+    }
+  ],
+  "preferred": [
+    {
+      "text": "양자화와 모델 압축 기법 이해"
+    },
+    {
+      "text": "소프트웨어 설계 기본기"
+    },
+    {
+      "text": "Triton 커널·CUDA 프로그래밍"
+    },
+    {
+      "text": "추론 성능 분석·최적화 경험"
+    }
+  ],
+  "apply_steps": [
+    {
+      "text": "Qualcomm 채용 사이트 접속",
+      "sub": "careers.qualcomm.com"
+    },
+    {
+      "text": "\"AI Model Efficiency\" 검색",
+      "sub": "공고 번호 3093983 · Seoul"
+    },
+    {
+      "text": "온라인 지원"
+    }
+  ],
+  "source": "출처 · Qualcomm 채용 사이트",
+  "short": "Qualcomm · AI 인턴",
+  "link": "https://careers.qualcomm.com/careers/job/446719751723",
+  "caption": "Qualcomm AI 모델 경량화 연구 인턴(AI Model Efficiency · Quantization) · 서울\n\nLLM 같은 AI 모델이 스마트 기기에서 효율적으로 돌아가도록 양자화(quantization)와 모델 경량화 기술을 연구·개발하는 인턴이에요.\n\n✔ 저비트 양자화 기법(PTQ / QAT) 구현·비교·개선\n✔ Qualcomm 하드웨어에서 정확도와 성능(지연 시간·처리량·메모리) 측정\n✔ 효율적인 추론 커널과 모델 압축 기법 시제품 제작·최적화\n✔ 해외 팀과 함께 연구 시제품을 제품 수준으로 발전\n✔ 결과 문서화와 팀 발표\n\n지원 조건\n· 컴퓨터공학·전기공학 또는 관련 전공 학사·석사·박사 과정 재학 중\n· 능숙한 Python\n· PyTorch 등 딥러닝 프레임워크 사용 경험\n· 문제 해결과 디버깅 능력\n\n양자화·모델 압축 이해, 소프트웨어 설계 기본기, Triton 커널·CUDA 프로그래밍, 추론 성능 분석·최적화 경험이 있으면 우대해요.\n\n인턴 기간은 원문에 나와 있지 않아요.\n\n원문에 마감일은 나와 있지 않아요.\n원문: Qualcomm 채용 사이트 (careers.qualcomm.com)\n\n※ 원문 공고를 한국어로 정리한 내용이에요. 지원 전 원문을 꼭 확인하세요.\n\n#외국계취업 #반도체취업 #Qualcomm #퀄컴 #인턴 #AI인턴 #딥러닝 #양자화 #대학생인턴",
+  "slides": 5
+}
